@@ -36,3 +36,6 @@ Thumbs.db
 # right interpreter and kernel). Personal overrides go in settings.local.json, which is ignored.
 .vscode/settings.local.json
 .vscode/*.log
+
+# ---- advisor notebook outputs (recommendation.json, run log) -------------------------------------
+outputs/

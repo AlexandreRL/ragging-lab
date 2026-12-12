@@ -1,0 +1,808 @@
+{
+ "name": "embedfit PT-BR demo corpus",
+ "description": "Fictitious Brazilian-Portuguese documents (scientific reports, corporate/technical manuals, customer-service/legal/narrative text) with hand-labelled queries and verbatim answer spans. All organisations, people and studies are invented.",
+ "language": "pt-BR",
+ "license": "MIT (same as the repository)",
+ "documents": [
+  {
+   "doc_id": "CIE-01",
+   "title": "Suplementação semanal de colecalciferol e quedas em idosos institucionalizados: ensaio clínico randomizado QUEDA-D",
+   "genre": "artigo-cientifico",
+   "text": "## Resumo\n\nContexto: as quedas são a principal causa de lesão entre residentes de instituições de longa permanência para idosos (ILPI), e a hipovitaminose D é altamente prevalente nessa população, que raramente se expõe ao sol. Objetivo: avaliar se a suplementação semanal de colecalciferol em dose elevada reduz a taxa de quedas em idosos institucionalizados. Métodos: ensaio clínico randomizado (ECR) QUEDA-D, duplo-cego, controlado por placebo, conduzido em 38 ILPI de três estados do Sudeste, com seguimento de 12 meses. Resultados: 612 residentes foram randomizados. Apesar da elevação expressiva das concentrações séricas de 25-hidroxivitamina D no grupo tratado, a frequência de quedas foi praticamente idêntica nos dois braços do estudo. Também não houve diferença em fraturas, hospitalizações ou mortalidade. Conclusão: em idosos institucionalizados, a suplementação semanal em dose elevada corrigiu a deficiência bioquímica, mas não preveniu quedas.\n\nAutores: Helena M. Taveira, Rogério Antunes Brisola, Celina Paraguassu Vidal e Otávio L. Nascente, do Instituto de Gerontologia Aplicada do Vale do Paraguaçu. Publicado na Revista Brasileira de Envelhecimento Clínico, volume 14, número 3.\n\n## Introdução\n\nEstima-se que entre 40% e 60% dos residentes de ILPI sofram ao menos uma queda por ano, proporção duas a três vezes maior do que a observada entre idosos que vivem na comunidade. As consequências vão muito além da fratura de quadril: medo de cair, restrição voluntária de mobilidade, perda de massa muscular e maior dependência para atividades básicas de vida diária formam um ciclo que acelera o declínio funcional. Para as instituições, cada queda com lesão implica custos com transporte, atendimento de urgência e, frequentemente, internação.\n\nA vitamina D participa da homeostase do cálcio e do fósforo e, segundo diversos estudos experimentais, também da função do músculo esquelético, por meio de receptores presentes nas fibras do tipo II. Essa plausibilidade biológica motivou dezenas de ensaios clínicos nas últimas duas décadas. Os resultados, contudo, são heterogêneos. Ensaios com doses diárias moderadas em populações com deficiência sugeriram benefício, enquanto estudos com megadoses anuais ou mensais chegaram a observar aumento de quedas, possivelmente por oscilações bruscas da concentração sérica do hormônio.\n\nA população institucionalizada brasileira foi pouco estudada. Em levantamentos prévios conduzidos por nosso grupo, a mediana de 25-hidroxivitamina D [25(OH)D] entre residentes de ILPI foi inferior a 15 ng/mL, e mais de um terço apresentava concentrações abaixo de 10 ng/mL. Além disso, a administração semanal é atraente do ponto de vista operacional, porque reduz a carga de trabalho das equipes de enfermagem e facilita o registro da tomada supervisionada.\n\nDiante disso, desenhamos o ensaio QUEDA-D para testar a hipótese de que a suplementação semanal de colecalciferol, em comparação com placebo, reduziria a taxa de quedas em idosos residentes em ILPI ao longo de um ano.\n\nUma vantagem adicional do cenário institucional é a possibilidade de supervisão direta da tomada do suplemento, o que elimina uma das principais fontes de incerteza dos ensaios comunitários, nos quais a adesão costuma ser estimada por autorrelato ou contagem de comprimidos. Da mesma forma, a presença contínua de equipes de enfermagem permite o registro prospectivo das quedas, em vez de depender da memória de idosos com frequente comprometimento cognitivo. Esperava-se, portanto, que o estudo oferecesse uma estimativa menos enviesada do efeito da intervenção do que os ensaios anteriores realizados fora de instituições.\n\n## Métodos\n\nDesenho e cenário. Trata-se de um ECR multicêntrico, paralelo, duplo-cego, com alocação 1:1, conduzido entre março de 2021 e junho de 2023 em 38 ILPI filantrópicas e privadas localizadas em municípios de São Paulo, Minas Gerais e Rio de Janeiro. O protocolo foi aprovado pelo comitê de ética do instituto coordenador e registrado previamente em base pública de ensaios clínicos.\n\nParticipantes. Foram elegíveis residentes com 70 anos ou mais, com permanência prevista de pelo menos 12 meses na instituição e capazes de deambular, com ou sem dispositivo de auxílio. Foram excluídos idosos acamados, com hipercalcemia, litíase renal recente, insuficiência renal grave (taxa de filtração glomerular estimada abaixo de 30 mL/min/1,73 m²), sarcoidose ou em uso prévio de suplemento de vitamina D acima de 800 UI/dia. Residentes com demência puderam participar mediante consentimento do responsável legal.\n\nIntervenção. Os participantes do grupo intervenção receberam 50.000 UI de colecalciferol por via oral uma vez por semana, em cápsula gelatinosa, durante 52 semanas. O grupo controle recebeu cápsulas de placebo idênticas na aparência, no sabor e na embalagem. A tomada era supervisionada por técnicos de enfermagem e registrada em ficha própria. Nenhum participante recebeu cálcio adicional por protocolo, mas a ingestão dietética de cálcio foi estimada no início e no fim do estudo.\n\nRandomização e mascaramento. A sequência de alocação foi gerada por computador em blocos de tamanho variável, estratificada por instituição e por histórico de queda no ano anterior. Participantes, cuidadores, avaliadores e analistas permaneceram cegos à alocação até o travamento do banco de dados.\n\nDesfechos. O desfecho primário foi a taxa de quedas, definida como o número de quedas por pessoa-ano de acompanhamento. Queda foi definida como evento não intencional que levasse o indivíduo a repousar no chão ou em nível inferior. As quedas foram registradas prospectivamente pela equipe de enfermagem em diário padronizado e conferidas mensalmente por pesquisadores de campo. Os desfechos secundários incluíram proporção de participantes com ao menos uma queda, quedas com lesão, fraturas por fragilidade, hospitalizações, mortalidade, desempenho na Short Physical Performance Battery (SPPB) e força de preensão palmar.\n\nTamanho amostral. Assumindo taxa de 1,5 queda por pessoa-ano no grupo placebo e superdispersão moderada, calculou-se que 600 participantes conferiam poder de 80% para detectar redução relativa de 25% na taxa de quedas, com alfa bilateral de 0,05 e perda de seguimento de 15%.\n\nAnálise estatística. A análise principal seguiu o princípio de intenção de tratar. A razão de taxas de quedas foi estimada por regressão binomial negativa, com ajuste para instituição e histórico de queda. Desfechos dicotômicos foram analisados por regressão log-binomial, expressos como risco relativo (RR) com intervalo de confiança de 95% (IC95%). Subgrupos pré-especificados incluíram concentração basal de 25(OH)D, sexo, idade, índice de massa corporal (IMC) e presença de demência.\n\n## Resultados\n\nDos 1.047 residentes triados, 612 foram randomizados (306 por grupo). A idade média foi de 83,4 anos (desvio-padrão 6,9), 71% eram mulheres e 44% tinham diagnóstico de demência. O IMC médio foi de 24,1 kg/m² e 58% haviam caído pelo menos uma vez nos 12 meses anteriores à inclusão. As características basais estavam bem balanceadas entre os grupos.\n\nA adesão, medida pelo registro de tomadas supervisionadas, foi de 94% no grupo colecalciferol e de 93% no grupo placebo. Ao todo, 71 participantes morreram ou foram transferidos antes de completar o seguimento, com distribuição semelhante entre os braços.\n\nA concentração média de 25(OH)D subiu de 14,8 ng/mL para 41,2 ng/mL no grupo tratado, enquanto no grupo placebo passou de 15,1 ng/mL para 15,6 ng/mL. Aos seis meses, 89% dos participantes suplementados já apresentavam valores acima de 30 ng/mL.\n\nDurante 548 pessoas-ano de acompanhamento, foram registradas 776 quedas. A taxa de quedas foi de 1,42 por pessoa-ano no grupo colecalciferol e de 1,38 por pessoa-ano no grupo placebo (razão de taxas 1,03; IC95% 0,88–1,21; p = 0,71). A proporção de participantes com ao menos uma queda também foi semelhante (61% versus 59%).\n\n| Desfecho | Colecalciferol (n = 306) | Placebo (n = 306) | Estimativa (IC95%) |\n|---|---|---|---|\n| Quedas por pessoa-ano | 1,42 | 1,38 | Razão de taxas 1,03 (0,88–1,21) |\n| Pelo menos uma queda | 61% | 59% | RR 1,03 (0,92–1,16) |\n| Quedas com lesão | 0,31 por pessoa-ano | 0,33 por pessoa-ano | Razão de taxas 0,94 (0,72–1,23) |\n| Fraturas por fragilidade | 21 | 24 | RR 0,88 (0,50–1,54) |\n| Hospitalizações | 87 | 91 | RR 0,96 (0,75–1,22) |\n| Óbitos | 29 | 26 | RR 1,12 (0,68–1,84) |\n\nNa análise de subgrupos, não se observou interação significativa com sexo, idade, IMC ou demência. No subgrupo com deficiência grave na linha de base (25(OH)D < 10 ng/mL; n = 143), a razão de taxas foi de 0,79 (IC95% 0,58–1,07), sem significância estatística. O teste de interação para esse subgrupo resultou em p = 0,09.\n\nQuanto ao desempenho físico, a variação média no escore da SPPB ao longo de 12 meses foi de −0,6 ponto no grupo tratado e de −0,7 ponto no grupo placebo. A força de preensão palmar diminuiu em ambos os grupos, cerca de 1,1 kg, sem diferença entre eles.\n\nEventos adversos graves ocorreram em 34% dos participantes de cada grupo e nenhum foi considerado relacionado à intervenção. Foram identificados três casos de hipercalcemia leve no grupo colecalciferol e um no grupo placebo, todos assintomáticos e resolvidos sem suspensão definitiva do tratamento. Não houve casos de nefrolitíase.\n\nUma análise de sensibilidade restrita aos 541 participantes que completaram pelo menos 80% das tomadas previstas produziu resultado praticamente idêntico ao da análise principal (razão de taxas 1,01; IC95% 0,85–1,20). A exclusão das quedas ocorridas no primeiro mês, período em que a concentração sérica ainda estava em ascensão, também não alterou a conclusão.\n\n## Discussão\n\nO ensaio QUEDA-D não confirmou a hipótese principal. Embora a dose semanal de 50.000 UI tenha corrigido a deficiência bioquímica em praticamente todos os participantes, a frequência de quedas não se alterou. O intervalo de confiança da estimativa principal exclui, com razoável segurança, reduções superiores a 12%, o que torna improvável um benefício clinicamente relevante na população estudada.\n\nEsses achados contrastam com estudos que testaram doses diárias moderadas em idosos que vivem na comunidade, nos quais foram descritas reduções de quedas da ordem de 15% a 20%. Diferenças de população ajudam a explicar a discrepância: residentes de ILPI têm múltiplas causas concorrentes de queda, como uso de psicotrópicos, hipotensão ortostática, déficit cognitivo e barreiras ambientais, que provavelmente não são modificáveis por um único nutriente. Também é possível que o esquema semanal produza flutuações séricas menos favoráveis ao músculo do que a administração diária, embora o intervalo semanal seja bem mais curto que o das megadoses anuais associadas a dano.\n\nO sinal sugestivo no subgrupo com deficiência grave merece cautela. A análise foi pré-especificada, mas o número de participantes era pequeno e o teste de interação não atingiu significância. Esse achado deve ser tratado como gerador de hipótese para futuros ensaios focados em idosos com concentrações muito baixas.\n\nA ausência de efeito sobre a SPPB e a força de preensão é coerente com o resultado principal e enfraquece a hipótese de que a correção da deficiência, por si só, melhore a função muscular em idosos muito frágeis. É possível que, nessa população, a sarcopenia instalada e a inatividade física prolongada limitem a capacidade de resposta do músculo. Intervenções que combinem vitamina D, aporte proteico adequado e exercício resistido supervisionado talvez tenham maior chance de sucesso e merecem avaliação em ensaios fatoriais.\n\nDo ponto de vista prático, nossos resultados não sustentam a suplementação rotineira de vitamina D em ILPI com a finalidade exclusiva de prevenir quedas. A correção da deficiência pode ter outras indicações, como saúde óssea em pacientes com osteoporose tratada, mas programas de prevenção de quedas nessas instituições devem priorizar intervenções multifatoriais: revisão de medicamentos, exercícios de equilíbrio e força, adequação do ambiente e vigilância de períodos de maior risco, como a madrugada.\n\n## Limitações\n\nO estudo tem limitações. Primeiro, as quedas foram registradas pela equipe de enfermagem das próprias instituições, e quedas sem testemunha podem ter sido subnotificadas, sobretudo no turno noturno, quando a proporção de cuidadores por residente é menor. Esse viés, porém, tende a ser não diferencial entre grupos cegos. Segundo, a mortalidade e as transferências reduziram o tempo de exposição efetivo para 548 pessoas-ano, abaixo das 612 previstas, o que diminuiu discretamente o poder estatístico. Terceiro, o estudo não incluiu suplementação de cálcio, e a ingestão dietética mediana de cálcio foi de apenas 520 mg/dia, o que pode ter limitado o efeito sobre o osso. Por fim, o subgrupo com deficiência grave tinha apenas 143 participantes, número insuficiente para detectar com confiança efeitos moderados, e os resultados não podem ser generalizados para idosos que vivem na comunidade ou para esquemas diários de baixa dose.\n\n## Conclusão\n\nEm idosos residentes em instituições de longa permanência, a suplementação semanal de 50.000 UI de colecalciferol durante um ano elevou as concentrações de 25(OH)D a níveis considerados adequados, mas não reduziu a taxa de quedas, as fraturas ou as hospitalizações. A prevenção de quedas nesse cenário deve se apoiar em estratégias multifatoriais."
+  },
+  {
+   "doc_id": "CIE-02",
+   "title": "Colecalciferol diário em baixa dose e quedas em idosas da comunidade: ensaio PASSO-FIRME",
+   "genre": "artigo-cientifico",
+   "text": "## Resumo\n\nEnsaio PASSO-FIRME: colecalciferol diário em baixa dose e quedas em idosas da comunidade. Ingrid S. Valadares, Joaquim Perdigão Ramalho e Talita Avancini, Núcleo de Estudos do Envelhecimento da Universidade Estadual do Alto Uruguai. Publicado nos Cadernos de Saúde do Idoso, volume 9.\n\nContexto: a eficácia da vitamina D na prevenção de quedas parece depender da dose, do intervalo de administração e do perfil da população. Poucos ensaios avaliaram esquemas diários de baixa dose em mulheres idosas que vivem de forma independente na comunidade.\n\nMétodos: realizamos um ECR duplo-cego, controlado por placebo, com 480 mulheres de 65 anos ou mais, cadastradas em unidades básicas de saúde de quatro municípios gaúchos e com concentração sérica de 25(OH)D entre 10 e 30 ng/mL. As participantes foram alocadas para receber 1.000 UI de colecalciferol por dia ou placebo durante 18 meses, sem suplementação de cálcio. As quedas foram autorrelatadas em calendários mensais devolvidos por correio e confirmadas por contato telefônico. O desfecho primário foi a incidência de quedas. Os desfechos secundários incluíram quedas com fratura, força de preensão palmar, tempo no teste Levantar e Andar Cronometrado (TUG) e eventos adversos. A análise seguiu o princípio de intenção de tratar, com modelos de Poisson ajustados para município e histórico de quedas.\n\nResultados: a idade média foi de 72,6 anos e o IMC médio de 27,8 kg/m². A concentração média de 25(OH)D passou de 21,4 ng/mL para 33,9 ng/mL no grupo tratado. Ao final de 18 meses, a incidência de quedas foi 19% menor no grupo colecalciferol (RR 0,81; IC95% 0,68–0,96; p = 0,02). O benefício foi mais evidente entre participantes com histórico de queda no ano anterior. Quedas com fratura foram raras (9 versus 13 eventos) e não diferiram entre os grupos. Não houve casos de hipercalcemia. A adesão, estimada pela contagem de cápsulas, foi de 88%, e 41 participantes (8,5%) abandonaram o estudo, sem diferença entre os grupos.\n\nConclusão: em idosas da comunidade com insuficiência leve a moderada de vitamina D, a suplementação diária de 1.000 UI reduziu modestamente a incidência de quedas. Os resultados não devem ser extrapolados para idosos institucionalizados ou para esquemas intermitentes de dose elevada, que envolvem populações e farmacocinética distintas."
+  },
+  {
+   "doc_id": "CIE-03",
+   "title": "Irrigação por gotejamento subsuperficial e produtividade da soja no cerrado: três safras em Latossolo Vermelho",
+   "genre": "artigo-cientifico",
+   "text": "## Resumo\n\nA produtividade da soja no cerrado é cada vez mais limitada por veranicos durante o enchimento de grãos. Este estudo avaliou, ao longo de três safras, o efeito da irrigação suplementar por gotejamento subsuperficial sobre a produtividade e a eficiência do uso da água da cultura em Latossolo Vermelho do Planalto Central. A irrigação com reposição integral da evapotranspiração da cultura elevou a produtividade média em mais de um terço em relação ao sequeiro, e a reposição parcial preservou a maior parte desse ganho com economia substancial de água.\n\nAutores: Marcelo D. Furtado, Ana Clara Bettiol e Renan Quixadá Lobo, Fazenda-Escola Chapada Alta, Universidade Federal do Planalto Central. Publicado na Revista de Agronomia do Cerrado, volume 31.\n\n## Introdução\n\nO cerrado responde por parcela majoritária da soja produzida no país, mas a distribuição irregular das chuvas tem provocado perdas recorrentes. Períodos de estiagem de duas a quatro semanas em pleno período chuvoso, os chamados veranicos, coincidem com frequência com as fases de floração e enchimento de grãos, as mais sensíveis ao déficit hídrico. A irrigação por pivô central é a alternativa mais difundida, porém exige alto investimento e grande disponibilidade de outorga. O gotejamento subsuperficial, com tubos enterrados que permanecem por várias safras, pode aplicar água com maior uniformidade e menor perda por evaporação.\n\nApesar desse potencial, os dados experimentais sobre gotejamento em soja de grande escala no cerrado ainda são escassos. A maior parte dos trabalhos disponíveis foi conduzida em parcelas pequenas, por uma única safra, ou com culturas de maior valor agregado, como café e hortaliças. Também não está claro se a reposição integral da demanda hídrica é necessária ou se lâminas reduzidas, aplicadas de forma deficitária e controlada, oferecem retorno econômico superior. O objetivo deste trabalho foi quantificar o efeito de diferentes lâminas de reposição por gotejamento subsuperficial sobre a produtividade, os componentes de produção e a eficiência do uso da água da soja, em três safras consecutivas com regimes de chuva contrastantes.\n\n## Métodos\n\nO experimento foi conduzido nas safras 2021/22, 2022/23 e 2023/24, em Latossolo Vermelho distrófico argiloso, a 1.020 m de altitude. Utilizou-se a cultivar BRX 7140, de grupo de maturidade 7.4, semeada com 300 mil plantas por hectare. O delineamento foi em blocos casualizados com quatro tratamentos e cinco repetições: sequeiro (sem irrigação) e gotejamento com reposição de 50%, 75% e 100% da evapotranspiração da cultura (ETc). As linhas de gotejadores foram enterradas a 25 cm de profundidade, com espaçamento de 1,0 m entre linhas e vazão de 1,6 L/h por emissor. A ETc foi estimada pelo método de Penman-Monteith a partir de estação meteorológica automática instalada a 200 m da área, e a irrigação era acionada sempre que a umidade do solo a 30 cm caía abaixo de 70% da capacidade de campo. A eficiência do uso da água (EUA) foi calculada como a razão entre a produtividade de grãos e o volume total de água recebido (chuva efetiva mais irrigação). Os dados foram submetidos à análise de variância conjunta e as médias comparadas pelo teste de Tukey a 5%.\n\n## Resultados\n\nA precipitação acumulada no ciclo variou de 612 mm a 884 mm entre as safras. A safra 2022/23 foi a mais crítica: um veranico de 23 dias sem chuva significativa ocorreu entre os estádios R3 e R5, período em que o sequeiro apresentou abortamento intenso de vagens.\n\n| Tratamento | Produtividade média (kg/ha) | Lâmina de irrigação (mm/safra) | EUA (kg/ha/mm) |\n|---|---|---|---|\n| Sequeiro | 3.410 c | 0 | 4,9 |\n| Gotejamento 50% ETc | 4.050 b | 74 | 5,3 |\n| Gotejamento 75% ETc | 4.480 a | 111 | 5,4 |\n| Gotejamento 100% ETc | 4.620 a | 148 | 5,2 |\n\nMédias seguidas da mesma letra não diferem pelo teste de Tukey (p < 0,05).\n\nNa média das três safras, a irrigação com reposição de 100% da ETc aumentou a produtividade da soja em 35,5% em relação ao sequeiro (4.620 contra 3.410 kg/ha; p < 0,001). A diferença entre as reposições de 75% e 100% da ETc não foi estatisticamente significativa, embora a primeira tenha utilizado 25% menos água. O maior ganho relativo ocorreu justamente em 2022/23, quando o tratamento integral superou o sequeiro em 58%. O peso de mil grãos e o número de vagens por planta foram os componentes de produção mais influenciados pela irrigação. No tratamento de 100% da ETc, o peso de mil grãos foi de 172 g, contra 148 g no sequeiro, e o número de vagens por planta passou de 41 para 53. A altura de plantas e o índice de acamamento não diferiram entre os tratamentos. O teor de proteína dos grãos manteve-se entre 36% e 38% em todas as parcelas.\n\n## Discussão\n\nOs resultados indicam que o gotejamento subsuperficial é uma ferramenta eficaz para estabilizar a produtividade da soja frente aos veranicos. A reposição de 75% da ETc destacou-se como a estratégia mais equilibrada, combinando produtividade estatisticamente igual à da reposição integral com maior EUA. Na análise econômica, considerando custo de implantação de R$ 14.800 por hectare, preço médio da saca do período e vida útil de dez anos para as linhas enterradas, o tempo de retorno do investimento no sistema de gotejamento foi estimado em 6,8 anos com reposição de 75% da ETc. Esse prazo diminui quando o sistema é utilizado também na segunda safra de milho ou feijão.\n\nA EUA ligeiramente menor no tratamento integral, em comparação com o de 75%, sugere que parte da água aplicada no regime de reposição total foi perdida por drenagem profunda ou não se converteu em grãos, o que é coerente com a resposta decrescente observada na curva de produção. Em anos de chuva regular, como 2023/24, os ganhos de produtividade foram menores, da ordem de 18%, o que reforça que o valor do gotejamento está sobretudo na redução do risco em safras secas, e não apenas no aumento da média.\n\n## Limitações\n\nO estudo foi conduzido em um único local e com uma única cultivar, o que limita a extrapolação para solos arenosos ou regiões de menor altitude. A análise econômica não considerou custos de outorga nem variação do preço da energia elétrica.\n\n## Conclusão\n\nO gotejamento subsuperficial aumentou significativamente a produtividade da soja no cerrado, sobretudo em safras com veranico, e a reposição de 75% da ETc ofereceu o melhor compromisso entre produtividade e uso da água."
+  },
+  {
+   "doc_id": "CIE-04",
+   "title": "Aplicativo SonoLeve para higiene do sono em adolescentes: ensaio randomizado por conglomerados em escolas públicas",
+   "genre": "artigo-cientifico",
+   "text": "## Resumo\n\nAdolescentes brasileiros dormem, em média, bem menos do que as oito a dez horas recomendadas. Avaliamos o aplicativo SonoLeve, que combina educação em higiene do sono, metas semanais e lembretes noturnos, em um ensaio randomizado por conglomerados em escolas públicas. O aplicativo produziu ganho modesto de duração do sono ao fim da intervenção, que não se manteve no acompanhamento tardio.\n\nAutores: Beatriz Alencastro Furlan, Diego Senna Maranhão e Lúcia Pimentel Okada, Laboratório de Cronobiologia e Saúde do Adolescente, Faculdade de Medicina de Campina do Sul. Publicado no Jornal Brasileiro de Sono e Comportamento, volume 6.\n\n## Introdução\n\nA puberdade desloca o ritmo circadiano para horários mais tardios, enquanto o início das aulas permanece cedo. O resultado é privação crônica de sono, associada a pior desempenho escolar, sintomas depressivos, maior risco de acidentes e ganho de peso. O uso de telas à noite agrava o quadro, tanto pela exposição à luz quanto pelo estímulo cognitivo. Intervenções presenciais de higiene do sono mostraram efeitos pequenos e de difícil escala. Aplicativos de celular, paradoxalmente o mesmo dispositivo associado ao problema, poderiam alcançar grande número de jovens a custo baixo.\n\nAs evidências sobre aplicativos de sono para adolescentes, entretanto, são limitadas. Revisões recentes identificaram poucos ensaios randomizados, em geral com amostras pequenas, recrutadas em clínicas ou por anúncios em redes sociais, e com desfechos exclusivamente autorrelatados. Faltam estudos em escolas públicas, com medida objetiva do sono e acompanhamento suficiente para avaliar a manutenção do efeito. Este estudo buscou preencher essa lacuna, testando a hipótese de que o uso do SonoLeve aumentaria o tempo total de sono em dias letivos em comparação com orientação mínima.\n\n## Métodos\n\nConduzimos um ensaio clínico randomizado por conglomerados em 14 escolas públicas estaduais de Campina do Sul, sorteadas em dois braços de sete escolas cada. Participaram 826 estudantes de 13 a 17 anos, matriculados entre o oitavo ano do ensino fundamental e o segundo ano do ensino médio, que possuíam smartphone próprio. As escolas do braço intervenção receberam acesso ao SonoLeve durante oito semanas; as do braço controle receberam um folheto informativo sobre sono e acesso ao aplicativo ao final do estudo. O SonoLeve oferecia módulos curtos sobre regularidade de horários, cafeína, exercício e uso de telas, além de um diário de sono com devolutiva automatizada e lembretes programados para uma hora antes do horário-alvo de deitar.\n\nO desfecho primário foi o tempo total de sono em noites de dias letivos, medido por actigrafia de punho durante sete dias consecutivos, na linha de base e na oitava semana. Os desfechos secundários incluíram latência do sono, horário médio de deitar, qualidade subjetiva do sono pelo Índice de Qualidade do Sono de Pittsburgh (PSQI), sonolência diurna e sintomas depressivos. Um subconjunto de 312 estudantes repetiu a actigrafia seis meses após o término da intervenção. As análises usaram modelos lineares mistos com efeito aleatório de escola, segundo o princípio de intenção de tratar. O tamanho amostral foi calculado para detectar diferença de 20 minutos no tempo total de sono, com desvio-padrão de 55 minutos, coeficiente de correlação intraclasse de 0,03, poder de 80% e alfa de 5%, prevendo perda de 20%.\n\n## Resultados\n\nA idade média foi de 15,1 anos e 54% dos participantes eram meninas. Na linha de base, o tempo total de sono médio nos dias letivos era de 6 horas e 38 minutos, e 71% dos estudantes dormiam menos de sete horas.\n\nNa oitava semana, o grupo SonoLeve dormia em média 21 minutos a mais por noite do que o grupo controle (IC95% 9 a 33 minutos; p = 0,001). A latência do sono caiu 7 minutos a mais no grupo intervenção, e o horário médio de deitar foi antecipado em 18 minutos. O escore do PSQI melhorou 1,1 ponto a mais no grupo intervenção, mas não houve diferença em sintomas depressivos.\n\nO engajamento foi irregular. Apenas 38% dos participantes do grupo intervenção usaram o aplicativo em quatro ou mais dias por semana ao longo das oito semanas, e o uso caiu de forma acentuada após a terceira semana. Entre os usuários assíduos, o ganho de sono chegou a 34 minutos. Os módulos mais acessados foram os de uso de telas e de cafeína, e os lembretes noturnos foram desativados por 29% dos usuários já na primeira semana. Meninas usaram o aplicativo com mais regularidade que meninos, mas o efeito sobre o sono não diferiu significativamente entre os sexos.\n\nNo acompanhamento de seis meses, a diferença entre os grupos havia se reduzido a 6 minutos por noite (IC95% −8 a 20 minutos; p = 0,41), sem significância estatística.\n\n## Discussão\n\nO SonoLeve produziu um efeito de curto prazo comparável ao de intervenções presenciais, com custo muito menor. A perda do benefício após seis meses, porém, indica que mudanças de hábito dependentes de motivação individual se dissipam quando cessam os lembretes. Estratégias combinadas, que incluam famílias e mudanças estruturais como o adiamento do início das aulas, parecem necessárias para efeitos duradouros.\n\nO padrão de uso observado é típico de intervenções digitais: o engajamento elevado nas primeiras semanas dá lugar a abandono progressivo. Recursos de gamificação, mensagens personalizadas a partir do diário de sono e participação de professores na divulgação poderiam prolongar a adesão. Também é plausível que o ganho de 21 minutos, embora estatisticamente robusto, seja insuficiente para alterar desfechos de saúde mental, o que ajuda a explicar a ausência de efeito sobre sintomas depressivos. Ensaios futuros devem testar versões com reforços periódicos e avaliar o desempenho escolar como desfecho.\n\n## Limitações\n\nO acompanhamento tardio incluiu apenas parte da amostra, e os estudantes que aceitaram repetir a actigrafia podem diferir dos demais. Não foi possível cegar os participantes, e o grupo controle pode ter sido contaminado por contato com alunos de outras escolas. Além disso, a actigrafia estima o sono a partir do movimento e tende a superestimar sua duração em adolescentes que permanecem imóveis na cama usando o celular. A amostra restringiu-se a estudantes com smartphone próprio, o que pode excluir os jovens de famílias mais pobres, e o estudo foi realizado em um único município, com calendário escolar e horário de início das aulas uniformes.\n\n## Conclusão\n\nUm aplicativo de higiene do sono aumentou a duração do sono de adolescentes ao fim de oito semanas, mas o efeito não persistiu seis meses depois."
+  },
+  {
+   "doc_id": "CIE-05",
+   "title": "Ilhas de calor urbanas, temperatura extrema e internações hospitalares em Porto Serrano, 2012–2021",
+   "genre": "artigo-cientifico",
+   "text": "## Resumo\n\nIntrodução: as ilhas de calor urbanas intensificam a exposição térmica em bairros densamente construídos, mas sua relação com a demanda hospitalar em cidades brasileiras de clima tropical de altitude é pouco conhecida. Objetivo: estimar a associação entre temperatura extrema, intensidade local da ilha de calor e internações hospitalares por causas cardiovasculares, renais e respiratórias. Métodos: estudo ecológico de séries temporais com dez anos de dados do sistema público de internações, combinados com temperatura de superfície derivada de satélite e temperatura do ar de estações meteorológicas. Resultados: o calor extremo esteve associado a aumento de internações cardiovasculares e renais, sobretudo entre idosos e em distritos com ilha de calor mais intensa; temperaturas noturnas elevadas mostraram associação mais forte do que as máximas diurnas. Conclusão: políticas de arborização, telhados frios e alertas de calor direcionados a bairros mais quentes podem reduzir a carga hospitalar associada ao calor.\n\nAutores: Rafaela Quintanilha Borges, Augusto Ferraz Lemes, Yasmin Coutinho Del Rio e Sérgio Hatsumi Prado, Observatório de Clima e Saúde Urbana de Porto Serrano. Publicado na Revista de Epidemiologia Ambiental Latino-Americana, volume 22.\n\n## Introdução\n\nO aumento da frequência e da intensidade das ondas de calor é uma das manifestações mais claras das mudanças climáticas sobre a saúde. Em áreas urbanas, o efeito é amplificado pelas ilhas de calor: superfícies impermeáveis, como asfalto e concreto, armazenam energia durante o dia e a liberam à noite, enquanto a escassez de vegetação reduz o resfriamento por evapotranspiração. Em consequência, bairros centrais e periferias densamente construídas podem registrar temperaturas vários graus acima das observadas em áreas arborizadas da mesma cidade.\n\nO calor sobrecarrega o sistema cardiovascular pela vasodilatação periférica, pelo aumento da frequência cardíaca e pela desidratação, que eleva a viscosidade sanguínea e favorece eventos trombóticos. Os rins sofrem com a redução do fluxo plasmático, e a lesão renal aguda é uma complicação conhecida da exposição prolongada. Idosos, pessoas com doenças crônicas e indivíduos em uso de diuréticos são particularmente vulneráveis, também porque a percepção de sede diminui com a idade.\n\nA maior parte das evidências sobre calor e internações provém de cidades de clima temperado do hemisfério norte. Em cidades tropicais, onde a população estaria supostamente mais adaptada, as estimativas são escassas e raramente consideram a heterogeneidade intraurbana. Porto Serrano, capital regional com cerca de 1,9 milhão de habitantes, situada em planalto a 850 m de altitude, apresenta forte contraste entre o centro verticalizado, as periferias autoconstruídas e os bairros com remanescentes de mata. Essa configuração oferece oportunidade para examinar se o efeito do calor sobre as internações varia conforme a intensidade local da ilha de calor.\n\nOs objetivos deste estudo foram: estimar a associação entre temperatura ambiente e internações por causas cardiovasculares, renais e respiratórias; avaliar a forma e a defasagem dessa associação; comparar o papel das temperaturas mínimas noturnas e máximas diurnas; e verificar se o risco difere entre distritos com diferentes intensidades de ilha de calor.\n\n## Métodos\n\nDesenho e população. Realizamos um estudo ecológico de séries temporais com dados diários de 1º de janeiro de 2012 a 31 de dezembro de 2021. Foram incluídas 412.380 internações de residentes de Porto Serrano registradas no sistema público de informações hospitalares, classificadas pelo diagnóstico principal segundo a CID-10 em três grupos: doenças cardiovasculares (I00–I99), doenças renais e do trato urinário (N00–N39) e doenças respiratórias (J00–J99). Internações eletivas e transferências entre hospitais foram excluídas para evitar dupla contagem.\n\nExposição. A temperatura do ar diária (média, mínima e máxima) foi obtida de quatro estações meteorológicas oficiais, e a média ponderada pela população foi atribuída a cada dia. A intensidade da ilha de calor de cada um dos 41 distritos foi estimada pela temperatura da superfície terrestre (LST) derivada de imagens orbitais termais de verão, calculada como a diferença entre a LST média do distrito e a LST média das áreas rurais vizinhas. Os distritos foram agrupados em quintis de intensidade da ilha de calor. Para cada distrito, foram também calculados a proporção de cobertura arbórea, a partir de classificação supervisionada de imagens de alta resolução, a densidade demográfica, a renda domiciliar média segundo o censo e a proporção de domicílios com telhado de fibrocimento ou metálico. Definiu-se calor extremo como temperatura média diária acima do percentil 90 da distribuição do período, equivalente a 25,7 °C.\n\nCovariáveis. Os modelos foram ajustados para umidade relativa, concentração de material particulado fino (MP2,5) e ozônio, dia da semana, feriados, tendência de longo prazo e sazonalidade.\n\nAnálise estatística. Utilizamos modelos lineares generalizados com distribuição quase-Poisson combinados a modelos não lineares de defasagem distribuída (DLNM), com defasagem máxima de 10 dias. Os resultados são apresentados como risco relativo (RR) e IC95%, comparando-se o percentil 99 da temperatura com a temperatura de mínimo risco, e também como RR por 1 °C acima do percentil 90. A modificação de efeito por idade (menos de 60 anos, 60 a 74 anos, 75 anos ou mais), sexo e quintil de ilha de calor foi avaliada por modelos estratificados e metarregressão. As análises de sensibilidade variaram a defasagem máxima, os graus de liberdade da tendência temporal e o indicador de temperatura.\n\n## Resultados\n\nDas 412.380 internações analisadas, 38,2% foram por doenças cardiovasculares, 21,5% por doenças renais e do trato urinário e 40,3% por doenças respiratórias. A temperatura média diária no período foi de 20,8 °C, com mínima absoluta de 6,1 °C e máxima absoluta de 34,9 °C. Foram identificados 365 dias de calor extremo, 61% deles concentrados nos últimos quatro anos da série, e 14 episódios que preenchiam critérios de onda de calor.\n\nA associação entre temperatura e internações cardiovasculares teve formato de J, com risco mínimo em torno de 19 °C e aumento acentuado acima do percentil 90. O efeito do calor foi imediato, concentrado nos dias 0 a 2 de defasagem, e não houve evidência de deslocamento de mortalidade ou de internações nos dias seguintes. Para o conjunto da população, cada 1 °C acima do percentil 90 associou-se a RR de 1,027 (IC95% 1,012–1,042) para internação cardiovascular. Entre idosos com 75 anos ou mais, cada 1 °C acima do percentil 90 associou-se a aumento de 4,8% nas internações cardiovasculares (RR 1,048; IC95% 1,026–1,071). Nos menores de 60 anos, a estimativa não foi significativa.\n\nAs internações por doenças renais mostraram associação ainda mais intensa com o calor extremo. No dia de calor extremo, em comparação com dias de temperatura de mínimo risco, as internações renais aumentaram 12% no período acumulado de defasagem de 0 a 3 dias (RR 1,12; IC95% 1,05–1,19). Os diagnósticos que mais contribuíram foram lesão renal aguda, infecção urinária e desidratação com repercussão renal.\n\nPara as doenças respiratórias, o calor extremo não se associou de forma significativa às internações (RR 1,03; IC95% 0,97–1,09); o risco respiratório esteve relacionado principalmente às temperaturas baixas do inverno.\n\nQuanto ao indicador de temperatura, os modelos baseados na temperatura mínima diária apresentaram melhor ajuste do que os baseados na máxima. Noites com temperatura mínima acima de 20 °C associaram-se a aumento de 9% nas internações cardiovasculares de idosos no dia seguinte (RR 1,09; IC95% 1,04–1,15), enquanto a temperatura máxima diurna, ajustada para a mínima, perdeu significância. Esse resultado sugere que a ausência de alívio térmico noturno, característica marcante das ilhas de calor, é determinante central do risco.\n\nA intensidade da ilha de calor variou de 1,2 °C a 7,9 °C entre os distritos. Os distritos situados no quintil mais intenso da ilha de calor apresentaram risco 21% maior de internação cardiovascular nos dias de calor extremo do que os do quintil menos intenso (RR 1,21; IC95% 1,09–1,34). Esses distritos tinham, em média, cobertura arbórea de 6% da área, contra 31% nos distritos do quintil mais frio, e concentravam maior proporção de domicílios com telhado de fibrocimento. A renda domiciliar média do quintil mais quente correspondia a menos da metade da observada no quintil mais frio, e a densidade demográfica era 2,4 vezes maior. A metarregressão indicou que cada 1 °C adicional de intensidade da ilha de calor elevou em 3,1% o efeito do calor extremo sobre as internações cardiovasculares.\n\nNão houve diferença consistente entre homens e mulheres. As análises de sensibilidade produziram estimativas semelhantes às principais, com variação inferior a 10% nos coeficientes. Estimou-se que, no período estudado, cerca de 2.940 internações cardiovasculares e 1.310 internações renais foram atribuíveis a dias de calor extremo, o que corresponde a um custo direto aproximado de R$ 11,6 milhões para o sistema público.\n\n## Discussão\n\nEste estudo mostra que, mesmo em uma cidade de clima tropical de altitude, considerada relativamente amena, o calor extremo se associa a aumento relevante de internações cardiovasculares e renais, especialmente entre idosos. Mais importante, o risco não é homogêneo no espaço urbano: distritos com ilha de calor mais intensa, menos arborizados e com habitações de pior qualidade térmica concentram o excesso de internações.\n\nA predominância do efeito das temperaturas noturnas tem implicações práticas. Os sistemas de alerta de calor costumam basear-se em temperaturas máximas previstas, mas nossos achados sugerem que previsões de mínimas elevadas seriam indicadores mais sensíveis de risco hospitalar. A recuperação fisiológica durante a noite parece ser decisiva, e moradias que retêm calor impedem esse alívio.\n\nOs efeitos observados entre idosos de 75 anos ou mais foram quase o dobro dos estimados para a população geral. Esse grupo combina menor capacidade de termorregulação, maior prevalência de insuficiência cardíaca e uso frequente de medicamentos que interferem no equilíbrio hidroeletrolítico, como diuréticos, inibidores da enzima conversora de angiotensina e antipsicóticos. Muitos vivem sozinhos e têm mobilidade reduzida, o que dificulta a busca de ambientes mais frescos durante as ondas de calor. Programas de visita domiciliar por agentes comunitários de saúde em dias de alerta, já testados em outras cidades, podem ser uma estratégia viável para esse grupo.\n\nA associação com doenças renais corrobora relatos de outros países sobre lesão renal aguda relacionada à desidratação. Orientações sobre hidratação, revisão de doses de diuréticos e monitoramento de idosos em dias quentes são medidas de baixo custo que podem ser incorporadas pela atenção primária. A ausência de associação com doenças respiratórias difere de estudos europeus e pode refletir a baixa poluição por ozônio na cidade ou a predominância de causas infecciosas sazonais.\n\nDo ponto de vista do planejamento urbano, a diferença de 21% no risco entre distritos extremos reforça que arborização, telhados frios, corredores de ventilação e áreas verdes não são apenas medidas de conforto, mas intervenções de saúde pública. A priorização dessas ações nos distritos mais quentes pode reduzir desigualdades em saúde, pois esses territórios coincidem com os de menor renda. A tendência de aumento dos dias de calor extremo na segunda metade da série sugere, além disso, que a carga hospitalar associada ao calor deve crescer nas próximas décadas caso não haja adaptação.\n\n## Limitações\n\nO desenho ecológico não permite inferências individuais, e a exposição foi atribuída pelo distrito de residência, sem considerar deslocamentos diários para trabalho ou estudo. A temperatura de superfície medida por satélite não equivale à temperatura do ar que as pessoas efetivamente respiram, embora as duas sejam correlacionadas em escala de bairro. As imagens termais refletem apenas condições de verão e de céu limpo. O registro do endereço nas autorizações de internação pode conter erros, e internações na rede privada não foram incluídas, o que pode subestimar a carga total e afetar desigualmente os distritos de maior renda. Por fim, não foi possível ajustar para uso de ar-condicionado no domicílio. A série de dez anos, embora longa, inclui o período de 2020 e 2021, no qual a pandemia de covid-19 alterou profundamente o padrão de uso dos serviços hospitalares; a exclusão desses dois anos, contudo, modificou pouco as estimativas. Também não dispúnhamos de dados de mortalidade extra-hospitalar, de modo que óbitos ocorridos em casa durante ondas de calor, sem passagem pelo hospital, não foram captados.\n\n## Conclusão\n\nEm Porto Serrano, o calor extremo esteve associado a mais internações cardiovasculares e renais, com maior risco entre idosos, em noites quentes e em distritos com ilha de calor mais intensa. Os resultados apoiam alertas de calor baseados em temperaturas mínimas e intervenções urbanas direcionadas aos bairros mais quentes."
+  },
+  {
+   "doc_id": "TEC-01",
+   "title": "Runbook de Operações de TI (RUN-TI-01)",
+   "genre": "manual-tecnico",
+   "text": "# Runbook de Operações de TI — Navalis Logística S.A.\n\nCódigo do documento: RUN-TI-01 | Versão 4.2 | Classificação: uso interno\n\n## 1. Escopo\n\nEste runbook descreve os procedimentos operacionais padrão da Diretoria de Tecnologia da Informação da Navalis Logística S.A. para manter a disponibilidade, a integridade e a segurança dos sistemas que suportam as operações de armazenagem, transporte rodoviário e cabotagem da companhia. Ele se aplica a todos os ambientes de produção hospedados no datacenter principal de Itajaí, no site secundário de Campinas e nos serviços contratados em nuvem pública.\n\nO documento é de leitura obrigatória para analistas do NOC (Network Operations Center), administradores de sistemas, administradores de banco de dados e para os gerentes que participam da escala de plantão. Procedimentos específicos de cada aplicação são mantidos em anexos próprios e não substituem as diretrizes gerais descritas aqui.\n\nFicam fora do escopo deste runbook os equipamentos embarcados nas embarcações, os coletores de dados dos armazéns terceirizados e as estações de trabalho de usuários finais, que seguem o Manual de Suporte ao Usuário (MAN-TI-03).\n\n## 2. Papéis e responsabilidades\n\nA operação de TI é organizada em quatro papéis principais. Cada colaborador da escala deve conhecer o seu papel e os limites da sua autoridade antes de assumir um turno.\n\n- Analista do NOC: monitora os painéis 24x7, abre os chamados de incidente, executa os procedimentos de primeiro nível e aciona as equipes resolvedoras.\n- Administrador de sistemas: responde pelos servidores, pelo armazenamento e pela virtualização, além de executar restaurações de backup quando solicitado.\n- Gerente de plantão: coordena incidentes P1 e P2, decide sobre comunicação externa e autoriza mudanças emergenciais fora do horário comercial.\n- Coordenador de segurança da informação: avalia eventos com suspeita de violação, decide sobre isolamento de ativos e conduz a análise forense quando necessária.\n\nA escala de plantão é publicada mensalmente no portal interno até o dia 25 do mês anterior. Trocas de turno precisam ser registradas no sistema de chamados com pelo menos 48 horas de antecedência, exceto em casos de saúde ou de emergência familiar devidamente comunicados ao gerente de plantão.\n\n## 3. Rotinas operacionais\n\n### 3.1 Monitoramento\n\nO monitoramento dos ambientes de produção é feito pela plataforma centralizada de observabilidade, que coleta métricas de infraestrutura, logs de aplicação e verificações sintéticas de disponibilidade a cada 60 segundos. Os alertas são classificados automaticamente em informativo, atenção e crítico.\n\nAlertas críticos geram chamado automático e notificação por SMS ao analista do NOC em turno. Se o alerta não for reconhecido em 10 minutos, a notificação é repetida para o gerente de plantão. Alertas de atenção devem ser analisados no mesmo turno e, quando persistirem por mais de duas horas, convertidos em chamado de problema.\n\nNo início de cada turno, o analista do NOC executa a checklist de passagem de turno, que inclui a verificação dos painéis de capacidade, a leitura dos chamados em aberto e a confirmação de que os jobs noturnos terminaram com sucesso. Qualquer pendência herdada do turno anterior deve ser registrada no livro de ocorrências eletrônico, com o nome do responsável pelo acompanhamento.\n\n### 3.2 Backup\n\nA política de cópias de segurança segue a regra 3-2-1: três cópias dos dados, em duas mídias diferentes, sendo uma delas fora do site principal. As cópias são executadas pela ferramenta corporativa de backup e acompanhadas diariamente pelo NOC.\n\nOs backups incrementais diários são executados entre 23h e 4h e mantidos por 35 dias no repositório em disco do datacenter de Itajaí. Os backups completos semanais são realizados aos domingos e retidos por 13 semanas. Os backups completos mensais são retidos por 5 anos para atender às exigências fiscais e contratuais.\n\nUma cópia de cada backup semanal é replicada para o site secundário de Campinas, e os backups mensais são enviados ao cofre imutável em nuvem, com bloqueio contra exclusão durante todo o período de retenção.\n\nTestes de restauração são obrigatórios. Todo mês, o administrador de sistemas restaura uma amostra aleatória de pelo menos cinco servidores em ambiente isolado e registra o tempo gasto e o resultado no relatório REL-BKP-01. Falhas em testes de restauração são tratadas como incidente P3 e precisam ter a causa identificada antes do teste do mês seguinte.\n\n### 3.3 Gestão de patches\n\nAs atualizações de segurança dos sistemas operacionais são aplicadas na janela de manutenção mensal, que ocorre na segunda quinta-feira de cada mês, das 22h às 2h. Antes da janela, os patches são instalados no ambiente de homologação e validados por pelo menos cinco dias úteis.\n\nVulnerabilidades classificadas como críticas pelo fabricante, ou que estejam sendo exploradas ativamente, devem ser corrigidas em até 72 horas, mesmo fora da janela mensal, por meio de mudança emergencial. Quando a correção não estiver disponível, o coordenador de segurança da informação define controles compensatórios, como bloqueio de portas ou regras adicionais no firewall.\n\n### 3.4 Capacidade\n\nOs indicadores de capacidade são revisados semanalmente pela Gerência de Infraestrutura. Servidores com uso médio de CPU acima de 75% por cinco dias consecutivos, ou volumes de armazenamento com ocupação acima de 80%, devem ter um plano de expansão registrado em até dez dias úteis.\n\nA projeção de crescimento é atualizada a cada trimestre com base no volume de cargas movimentadas e no número de clientes ativos no portal, de modo que as compras de hardware possam ser planejadas com pelo menos 90 dias de antecedência.\n\n### 3.5 Jobs agendados\n\nOs processamentos em lote, como o fechamento fiscal diário do ERP, a consolidação de inventário do WMS e a geração de faturas de frete, são orquestrados pelo agendador corporativo. Cada job possui um responsável técnico e um responsável de negócio cadastrados no catálogo de serviços.\n\nQuando um job crítico falha, o analista do NOC deve reexecutá-lo uma única vez, desde que o procedimento do anexo correspondente permita a reexecução. Persistindo a falha, o chamado é encaminhado ao responsável técnico com severidade compatível com o impacto: falhas que atrasem o faturamento ou a emissão de documentos fiscais de transporte são tratadas, no mínimo, como P2.\n\nAlterações no calendário de jobs seguem o processo de gestão de mudanças descrito na seção 8 e devem ser comunicadas às áreas usuárias com pelo menos três dias úteis de antecedência.\n\n## 4. Classificação de incidentes\n\nTodo incidente recebe uma severidade no momento da abertura. A severidade pode ser revista pelo gerente de plantão à medida que o impacto se torna mais claro. Os prazos abaixo contam a partir do registro do chamado e, para P1 e P2, valem 24 horas por dia, inclusive em feriados.\n\n| Severidade | Descrição | Tempo de resposta | Meta de resolução |\n|---|---|---|---|\n| P1 | Parada total de sistema crítico ou impacto em mais de um site | 15 minutos | 4 horas |\n| P2 | Degradação severa de sistema crítico ou parada de sistema não crítico | 30 minutos | 8 horas |\n| P3 | Falha parcial com solução de contorno disponível | 4 horas úteis | 3 dias úteis |\n| P4 | Dúvida, solicitação ou falha sem impacto operacional | 1 dia útil | 10 dias úteis |\n\nO tempo de resposta corresponde ao momento em que um técnico qualificado assume o chamado e inicia o diagnóstico; não basta a confirmação automática de recebimento enviada pelo sistema.\n\nIncidentes que afetem dados pessoais de clientes ou colaboradores devem, independentemente da severidade técnica, ser comunicados ao coordenador de segurança da informação em até uma hora, para avaliação das obrigações previstas na legislação de proteção de dados.\n\n## 5. Continuidade e recuperação\n\nOs objetivos de recuperação de cada sistema foram definidos na análise de impacto no negócio aprovada pelo Comitê de Tecnologia. O RPO (Recovery Point Objective) indica a perda máxima de dados tolerada, e o RTO (Recovery Time Objective) indica o tempo máximo para restabelecer o serviço após uma interrupção.\n\n| Código | Sistema | RPO | RTO |\n|---|---|---|---|\n| SIS-ERP-04 | ERP financeiro e fiscal | 15 minutos | 4 horas |\n| SIS-WMS-02 | Gestão de armazéns (WMS) | 5 minutos | 2 horas |\n| SIS-TMS-01 | Gestão de transportes (TMS) | 30 minutos | 6 horas |\n| SIS-POR-03 | Portal de clientes e rastreamento | 1 hora | 8 horas |\n| SIS-RH-05 | Folha de pagamento e ponto eletrônico | 24 horas | 48 horas |\n\nOs sistemas com RPO igual ou inferior a 15 minutos utilizam replicação contínua de banco de dados para o site secundário de Campinas. Os demais são recuperados a partir dos backups descritos na seção 3.2.\n\nO plano de recuperação de desastres é testado duas vezes por ano, em abril e em outubro, com a ativação real do site secundário durante um fim de semana. O resultado de cada teste é apresentado ao Comitê de Tecnologia, com as lições aprendidas e o plano de ação para as lacunas encontradas.\n\n## 6. Acesso remoto e segurança\n\nO acesso remoto aos ambientes corporativos é regido pela política POL-TI-07. Conforme a POL-TI-07, toda conexão por VPN exige autenticação multifator (MFA) com aplicativo autenticador homologado, sendo vedado o uso de SMS como segundo fator.\n\nContas administrativas são nominais e separadas das contas de uso diário. O acesso administrativo a servidores de produção só é permitido a partir do cofre de senhas privilegiadas, que grava a sessão e libera a credencial por no máximo oito horas.\n\nCredenciais de serviço são rotacionadas a cada 90 dias. Contas de prestadores de serviço possuem data de expiração obrigatória e são revisadas trimestralmente pelo gestor do contrato. Contas sem uso há mais de 45 dias são bloqueadas automaticamente.\n\nEm caso de suspeita de comprometimento de uma credencial, o analista do NOC deve bloqueá-la imediatamente, sem aguardar a confirmação do usuário, e abrir um incidente de segurança com severidade mínima P2.\n\n## 7. Escalonamento\n\nO escalonamento funcional ocorre quando o primeiro nível não possui conhecimento ou permissão para resolver o incidente; o escalonamento hierárquico ocorre quando o prazo de resolução está em risco ou o impacto ao negócio aumenta.\n\nPara incidentes P1, o gerente de plantão deve ser acionado por telefone imediatamente após a abertura do chamado. Se um incidente P1 não for resolvido dentro do RTO do sistema afetado, então o gerente de plantão convoca o Comitê de Crise e o diretor de TI assume a coordenação da resposta.\n\nPara incidentes P2, o gerente de plantão é acionado se não houver diagnóstico em até duas horas. Incidentes P3 e P4 seguem o fluxo normal da fila e são escalonados apenas quando o prazo de resolução atingir 80% do previsto.\n\nFornecedores são acionados pelo canal definido em contrato. O analista deve sempre registrar no chamado o número de protocolo do fornecedor e o horário do acionamento, pois essas informações são usadas no cálculo de penalidades contratuais.\n\n## 8. Gestão de mudanças\n\nNenhuma alteração em ambiente de produção pode ser feita sem registro de mudança aprovado. As mudanças são classificadas em padrão, normal e emergencial.\n\nMudanças padrão são atividades repetitivas, de baixo risco e com procedimento previamente aprovado, como a inclusão de usuários em grupos ou a renovação de certificados. Elas dispensam aprovação individual.\n\nMudanças normais são avaliadas pelo Comitê de Mudanças, que se reúne às terças-feiras. O pedido deve ser registrado até a sexta-feira anterior, com plano de implantação, plano de retorno e análise de impacto.\n\nMudanças emergenciais são aprovadas pelo gerente de plantão em conjunto com o coordenador do sistema afetado e devem ser ratificadas pelo Comitê de Mudanças na reunião seguinte. É proibido classificar como emergencial uma mudança cuja urgência decorra apenas de atraso no planejamento.\n\nDurante o período de congelamento, que vai de 15 de novembro a 10 de janeiro por conta do pico de movimentação de cargas, apenas mudanças emergenciais são permitidas.\n\n## 9. Comunicação\n\nA comunicação de incidentes aos usuários internos é feita pelo NOC por meio da página de status e por e-mail para a lista de gestores. Em incidentes P1, a primeira comunicação deve ser enviada em até 30 minutos e atualizada a cada hora até o encerramento.\n\nA comunicação com clientes externos é responsabilidade exclusiva da área de Relacionamento com Clientes, com base nas informações fornecidas pelo gerente de plantão. Nenhum técnico deve comentar incidentes em redes sociais ou com a imprensa.\n\nApós o encerramento de todo incidente P1 ou P2, é obrigatório elaborar um relatório pós-incidente em até cinco dias úteis, descrevendo a linha do tempo, a causa raiz, o impacto em SLA e as ações preventivas.\n\nOs relatórios pós-incidente são discutidos na reunião semanal de qualidade operacional, conduzida pela Gerência de Infraestrutura. As ações preventivas recebem responsável e prazo, e seu andamento é acompanhado até a conclusão no sistema de gestão de problemas. Incidentes recorrentes, com três ou mais ocorrências da mesma causa raiz em um trimestre, são apresentados ao Comitê de Tecnologia com proposta de solução definitiva.\n\n## 10. Revisão do documento\n\nEste runbook é revisado anualmente pela Gerência de Infraestrutura ou sempre que houver mudança relevante na arquitetura, nos contratos com fornecedores ou na estrutura organizacional. Sugestões de melhoria podem ser enviadas por meio do formulário FRM-TI-12 no portal interno."
+  },
+  {
+   "doc_id": "TEC-02",
+   "title": "Política de Viagens e Despesas — versão 2023",
+   "genre": "politica-corporativa",
+   "text": "# Política de Viagens e Despesas Corporativas — POL-FIN-02\n\nVersão 2023 | Vigência a partir de 1º de março de 2023 | Área responsável: Diretoria Financeira\n\n## 1. Objetivo\n\nEsta política estabelece as regras para solicitação, aprovação, realização e prestação de contas de viagens a serviço da Navalis Logística S.A., com o objetivo de garantir a segurança dos colaboradores, o uso responsável dos recursos da companhia e a conformidade com as normas fiscais aplicáveis.\n\n## 2. Abrangência\n\nAplica-se a todos os colaboradores, estagiários e diretores da Navalis Logística S.A. e de suas controladas, bem como a consultores contratados quando o contrato de prestação de serviços prever expressamente o reembolso de despesas de viagem.\n\n## 3. Solicitação e aprovação\n\nToda viagem deve ser solicitada no sistema de despesas corporativas (SIS-DSP-06) antes da emissão de qualquer bilhete ou reserva. A solicitação deve indicar o objetivo da viagem, o centro de custo, as datas previstas e a estimativa de gastos.\n\nViagens com custo estimado de até R$ 2.000,00 são aprovadas pelo gestor imediato. Viagens com custo estimado entre R$ 2.000,00 e R$ 5.000,00 exigem também a aprovação do gerente da área. Viagens com custo estimado acima de R$ 5.000,00 exigem aprovação do diretor da área.\n\nViagens internacionais, independentemente do valor, exigem aprovação do diretor da área e do diretor financeiro.\n\n## 4. Passagens aéreas\n\nAs passagens devem ser compradas exclusivamente pela agência de viagens credenciada, com antecedência mínima de 7 dias corridos da data de embarque. Compras realizadas com antecedência menor precisam de justificativa registrada pelo gestor no sistema.\n\nDeve ser escolhida a tarifa mais econômica disponível em um intervalo de duas horas em relação ao horário desejado. A classe executiva é permitida somente em voos internacionais com duração superior a 8 horas, contadas sem considerar as conexões.\n\nBagagem despachada é reembolsada quando a viagem tiver duração superior a 3 dias ou quando o colaborador transportar materiais de trabalho, como amostras, equipamentos ou documentos volumosos.\n\n## 5. Hospedagem e alimentação\n\nA hospedagem deve ser reservada pela agência credenciada, preferencialmente em hotéis da rede conveniada. Os tetos abaixo valem por noite, incluem taxas e café da manhã, e a diária de alimentação é paga por dia de viagem.\n\n| Localidade | Teto de hospedagem por noite | Diária de alimentação |\n|---|---|---|\n| Capitais e Distrito Federal | R$ 380,00 | R$ 120,00 |\n| Demais cidades do território nacional | R$ 280,00 | R$ 95,00 |\n| Exterior | US$ 220,00 | US$ 70,00 |\n\nA diária de alimentação dispensa a apresentação de comprovantes e cobre café da manhã, almoço, jantar e lanches. Quando a viagem não envolver pernoite, será paga meia diária. Bebidas alcoólicas não são reembolsáveis em nenhuma hipótese.\n\nHospedagem acima do teto somente será aceita quando não houver disponibilidade na rede conveniada, mediante aprovação prévia do gerente da área.\n\n## 6. Transporte local\n\nOs deslocamentos locais devem priorizar táxi ou carro por aplicativo na categoria básica. A locação de veículos só é permitida quando o roteiro incluir mais de um município no mesmo dia ou quando o custo for comprovadamente inferior ao das alternativas.\n\nO uso de veículo próprio é reembolsado à razão de R$ 0,95 por quilômetro rodado, calculado pela rota mais curta entre a origem e o destino, já incluídos combustível, desgaste e seguro. Pedágios e estacionamentos são reembolsados à parte, mediante comprovante.\n\n## 7. Adiantamentos\n\nO colaborador pode solicitar adiantamento de até 70% do valor estimado da viagem, com pedido registrado pelo menos 3 dias úteis antes do embarque. O adiantamento é depositado na conta-salário cadastrada e deve ser integralmente justificado na prestação de contas.\n\n## 8. Prestação de contas\n\nA prestação de contas deve ser registrada no SIS-DSP-06 em até 10 dias úteis após o retorno da viagem, com os comprovantes fiscais digitalizados e a indicação do centro de custo correspondente.\n\nSe a prestação de contas não for entregue no prazo, então novos adiantamentos ficam bloqueados até a regularização das pendências pelo colaborador.\n\nDespesas sem comprovante fiscal válido não serão reembolsadas, exceto a diária de alimentação e os deslocamentos por aplicativo cujo recibo eletrônico esteja vinculado à conta corporativa do colaborador.\n\n## 9. Cartão corporativo\n\nColaboradores que viajam com frequência superior a duas vezes por mês podem solicitar o cartão corporativo, mediante aprovação do gestor imediato e da Diretoria Financeira. O cartão deve ser utilizado exclusivamente para despesas previstas nesta política, sendo vedados saques em espécie, exceto em viagens internacionais para destinos onde o pagamento eletrônico não seja amplamente aceito.\n\nAs transações do cartão são importadas automaticamente para o SIS-DSP-06 e precisam ser conciliadas na prestação de contas da viagem correspondente. O uso indevido do cartão sujeita o colaborador ao ressarcimento imediato dos valores e às medidas disciplinares previstas no código de conduta.\n\nEm caso de perda ou roubo, o colaborador deve bloquear o cartão pelo aplicativo do banco emissor e comunicar a área de Contas a Pagar no primeiro dia útil seguinte.\n\n## 10. Despesas não reembolsáveis\n\n- Bebidas alcoólicas, cigarros e itens de uso pessoal.\n- Multas de trânsito, inclusive em veículos locados.\n- Lavanderia em viagens com duração inferior a cinco dias.\n- Entretenimento, passeios e compras pessoais.\n- Despesas de acompanhantes ou familiares.\n\n## 11. Disposições finais\n\nEsta versão substitui a versão 2019 da política de viagens e entra em vigor na data indicada no cabeçalho. Casos omissos serão analisados pela Diretoria Financeira, que poderá consultar o Comitê de Ética quando houver indício de conflito de interesses."
+  },
+  {
+   "doc_id": "TEC-03",
+   "title": "Política de Viagens e Despesas — versão 2025",
+   "genre": "politica-corporativa",
+   "text": "# Política de Viagens e Despesas Corporativas — POL-FIN-02\n\nVersão 2025 | Vigência a partir de 1º de fevereiro de 2025 | Área responsável: Diretoria Financeira\n\n## 1. Objetivo\n\nEsta política estabelece as regras para solicitação, aprovação, realização e prestação de contas de viagens a serviço da Navalis Logística S.A., com o objetivo de garantir a segurança dos colaboradores, o uso responsável dos recursos da companhia e a conformidade com as normas fiscais aplicáveis.\n\n## 2. Abrangência\n\nAplica-se a todos os colaboradores, estagiários e diretores da Navalis Logística S.A. e de suas controladas, bem como a consultores contratados quando o contrato de prestação de serviços prever expressamente o reembolso de despesas de viagem. Estagiários somente podem viajar acompanhados de um colaborador efetivo da mesma área.\n\n## 3. Solicitação e aprovação\n\nToda viagem deve ser solicitada no sistema de despesas corporativas (SIS-DSP-06) antes da emissão de qualquer bilhete ou reserva. A solicitação deve indicar o objetivo da viagem, o centro de custo, as datas previstas e a estimativa de gastos.\n\nViagens com custo estimado de até R$ 3.000,00 são aprovadas pelo gestor imediato. Viagens com custo estimado entre R$ 3.000,00 e R$ 8.000,00 exigem também a aprovação do gerente da área. Viagens com custo estimado acima de R$ 8.000,00 exigem aprovação do diretor da área.\n\nViagens internacionais, independentemente do valor, exigem aprovação do diretor da área e do diretor financeiro. Reuniões que possam ser realizadas por videoconferência sem prejuízo do resultado não justificam a aprovação de viagem.\n\n## 4. Passagens aéreas\n\nAs passagens devem ser compradas exclusivamente pela agência de viagens credenciada, com antecedência mínima de 10 dias corridos da data de embarque. Compras realizadas com antecedência menor precisam de justificativa registrada pelo gestor no sistema.\n\nDeve ser escolhida a tarifa mais econômica disponível em um intervalo de duas horas em relação ao horário desejado. A classe executiva é permitida somente em voos internacionais com duração superior a 10 horas, contadas sem considerar as conexões.\n\nBagagem despachada é reembolsada quando a viagem tiver duração superior a 2 dias ou quando o colaborador transportar materiais de trabalho, como amostras, equipamentos ou documentos volumosos.\n\n## 5. Hospedagem e alimentação\n\nA hospedagem deve ser reservada pela agência credenciada, preferencialmente em hotéis da rede conveniada. Os tetos abaixo valem por noite, incluem taxas e café da manhã, e a diária de alimentação é paga por dia de viagem.\n\n| Localidade | Teto de hospedagem por noite | Diária de alimentação |\n|---|---|---|\n| Capitais e Distrito Federal | R$ 450,00 | R$ 150,00 |\n| Demais cidades do território nacional | R$ 320,00 | R$ 110,00 |\n| Exterior | US$ 260,00 | US$ 85,00 |\n\nA diária de alimentação dispensa a apresentação de comprovantes e cobre café da manhã, almoço, jantar e lanches. Quando a viagem não envolver pernoite, será paga meia diária. Bebidas alcoólicas não são reembolsáveis em nenhuma hipótese.\n\nHospedagem acima do teto somente será aceita quando não houver disponibilidade na rede conveniada, mediante aprovação prévia do gerente da área. A partir desta versão, a hospedagem em imóveis de aluguel por temporada também é admitida, desde que respeite o mesmo teto e seja contratada pela agência credenciada.\n\n## 6. Transporte local\n\nOs deslocamentos locais devem priorizar táxi ou carro por aplicativo na categoria básica. A locação de veículos só é permitida quando o roteiro incluir mais de um município no mesmo dia ou quando o custo for comprovadamente inferior ao das alternativas.\n\nO uso de veículo próprio é reembolsado à razão de R$ 1,10 por quilômetro rodado, calculado pela rota mais curta entre a origem e o destino, já incluídos combustível, desgaste e seguro. Pedágios e estacionamentos são reembolsados à parte, mediante comprovante.\n\n## 7. Adiantamentos\n\nO colaborador pode solicitar adiantamento de até 60% do valor estimado da viagem, com pedido registrado pelo menos 5 dias úteis antes do embarque. O adiantamento é depositado na conta-salário cadastrada e deve ser integralmente justificado na prestação de contas.\n\n## 8. Prestação de contas\n\nA prestação de contas deve ser registrada no SIS-DSP-06 em até 5 dias úteis após o retorno da viagem, com os comprovantes fiscais digitalizados e a indicação do centro de custo correspondente.\n\nSe a prestação de contas não for entregue no prazo, então novos adiantamentos ficam bloqueados e, após 30 dias corridos de atraso, o valor adiantado é descontado em folha de pagamento.\n\nDespesas sem comprovante fiscal válido não serão reembolsadas, exceto a diária de alimentação e os deslocamentos por aplicativo cujo recibo eletrônico esteja vinculado à conta corporativa do colaborador.\n\n## 9. Cartão corporativo\n\nColaboradores que viajam com frequência superior a duas vezes por mês podem solicitar o cartão corporativo, mediante aprovação do gestor imediato e da Diretoria Financeira. O cartão deve ser utilizado exclusivamente para despesas previstas nesta política, sendo vedados saques em espécie, exceto em viagens internacionais para destinos onde o pagamento eletrônico não seja amplamente aceito.\n\nAs transações do cartão são importadas automaticamente para o SIS-DSP-06 e precisam ser conciliadas na prestação de contas da viagem correspondente. O uso indevido do cartão sujeita o colaborador ao ressarcimento imediato dos valores e às medidas disciplinares previstas no código de conduta.\n\nEm caso de perda ou roubo, o colaborador deve bloquear o cartão pelo aplicativo do banco emissor e comunicar a área de Contas a Pagar no primeiro dia útil seguinte.\n\n## 10. Despesas não reembolsáveis\n\n- Bebidas alcoólicas, cigarros e itens de uso pessoal.\n- Multas de trânsito, inclusive em veículos locados.\n- Lavanderia em viagens com duração inferior a cinco dias.\n- Entretenimento, passeios e compras pessoais.\n- Despesas de acompanhantes ou familiares.\n- Upgrades de assento ou de categoria de quarto não previstos nesta política.\n\n## 11. Disposições finais\n\nEsta versão substitui integralmente a versão 2023 da política de viagens e entra em vigor na data indicada no cabeçalho. Casos omissos serão analisados pela Diretoria Financeira, que poderá consultar o Comitê de Ética quando houver indício de conflito de interesses."
+  },
+  {
+   "doc_id": "TEC-04",
+   "title": "Acordo de Nível de Serviço — Teralume Infraestrutura Digital",
+   "genre": "contrato-sla",
+   "text": "# Acordo de Nível de Serviço — Contrato CT-2024-118\n\nPartes: Navalis Logística S.A., doravante CONTRATANTE, e Teralume Infraestrutura Digital Ltda., doravante CONTRATADA.\n\nEste Acordo de Nível de Serviço (ANS, ou SLA) integra o contrato de prestação de serviços de hospedagem em datacenter, conectividade e operação assistida de infraestrutura e estabelece os indicadores de desempenho, os prazos de atendimento, as penalidades e as hipóteses de exceção aplicáveis à CONTRATADA.\n\n## Cláusula 1 — Objeto\n\nCláusula 1.1. O presente acordo abrange os serviços de colocation no datacenter da CONTRATADA em Joinville, os links dedicados de conectividade entre esse datacenter e as unidades da CONTRATANTE, e o serviço de operação assistida de servidores físicos e virtuais.\n\nCláusula 1.2. Serviços adicionais contratados por aditivo passam a ser regidos por este acordo, salvo disposição expressa em contrário no respectivo aditivo.\n\n## Cláusula 2 — Definições\n\nCláusula 2.1. Disponibilidade é o percentual do tempo, em um mês civil, durante o qual o serviço esteve plenamente operacional e acessível a partir das unidades da CONTRATANTE.\n\nCláusula 2.2. Indisponibilidade é qualquer período, superior a cinco minutos contínuos, em que o serviço esteja inacessível ou apresente perda de pacotes superior a 5% nos links dedicados.\n\nCláusula 2.3. Manutenção programada é a intervenção planejada pela CONTRATADA e comunicada à CONTRATANTE nos termos da Cláusula 5.\n\nCláusula 2.4. Crédito de serviço é o desconto aplicado sobre a mensalidade como compensação pelo descumprimento dos níveis de serviço acordados.\n\n## Cláusula 3 — Disponibilidade\n\nCláusula 3.1. A CONTRATADA garante disponibilidade mensal mínima de 99,8% (noventa e nove inteiros e oito décimos por cento) para cada um dos serviços abrangidos por este acordo.\n\nCláusula 3.2. A disponibilidade é calculada pela fórmula: (minutos totais do mês − minutos de indisponibilidade) ÷ minutos totais do mês × 100, desconsiderados os períodos de exceção previstos na Cláusula 7.\n\nCláusula 3.3. A medição oficial é feita pela ferramenta de monitoramento da CONTRATADA, sendo facultado à CONTRATANTE apresentar registros do seu próprio NOC para contestação em até dez dias úteis após o recebimento do relatório mensal.\n\n## Cláusula 4 — Atendimento e suporte\n\nCláusula 4.1. Os chamados abertos pela CONTRATANTE serão atendidos conforme a severidade informada no momento da abertura, observados os prazos da tabela a seguir.\n\n| Severidade | Exemplo | Primeira resposta | Solução ou contorno |\n|---|---|---|---|\n| Crítica | Indisponibilidade total de serviço ou de link dedicado | 15 minutos | 4 horas |\n| Alta | Degradação relevante de desempenho | 1 hora | 8 horas |\n| Média | Falha isolada sem impacto operacional amplo | 4 horas | 2 dias úteis |\n| Baixa | Dúvidas e solicitações de informação | 1 dia útil | 5 dias úteis |\n\nCláusula 4.2. O atendimento de severidade crítica e alta funciona 24 horas por dia, sete dias por semana, pelo telefone da central de operações e pelo portal de chamados. As severidades média e baixa são atendidas em dias úteis, das 8h às 18h.\n\nCláusula 4.3. Se a CONTRATADA não emitir a primeira resposta de um chamado crítico dentro do prazo, então a CONTRATANTE poderá acionar diretamente o gerente de contas da CONTRATADA, e cada hora adicional de atraso gera crédito de 1% sobre a mensalidade do serviço afetado.\n\nCláusula 4.4. A CONTRATADA manterá equipe técnica com conhecimento dos ambientes da CONTRATANTE e informará, com antecedência mínima de 15 dias, qualquer substituição do gerente de contas ou do responsável técnico designado.\n\nCláusula 4.5. A CONTRATADA poderá reclassificar a severidade de um chamado somente com a concordância registrada da CONTRATANTE.\n\n## Cláusula 5 — Manutenção programada\n\nCláusula 5.1. As manutenções programadas devem ser comunicadas por e-mail ao NOC da CONTRATANTE com antecedência mínima de 72 horas, contendo a descrição da atividade, o impacto esperado e o plano de retorno.\n\nCláusula 5.2. As manutenções programadas devem ocorrer preferencialmente aos domingos, entre 0h e 6h, e não podem somar mais de oito horas por mês.\n\nCláusula 5.3. Durante o período de congelamento informado pela CONTRATANTE, compreendido entre 15 de novembro e 10 de janeiro, a CONTRATADA não realizará manutenções programadas, salvo para correção de vulnerabilidade crítica.\n\n## Cláusula 6 — Créditos de serviço\n\nCláusula 6.1. O descumprimento da disponibilidade mensal garantida gera créditos de serviço conforme a faixa apurada.\n\n| Disponibilidade apurada no mês | Crédito sobre a mensalidade do serviço |\n|---|---|\n| Inferior a 99,8% e igual ou superior a 99,5% | 5% |\n| Inferior a 99,5% e igual ou superior a 99,0% | 10% |\n| Inferior a 99,0% e igual ou superior a 97,0% | 20% |\n| Inferior a 97,0% | 30% |\n\nCláusula 6.2. Os créditos de serviço são limitados a 30% (trinta por cento) do valor mensal total do contrato e serão aplicados na fatura do mês subsequente ao da apuração.\n\nCláusula 6.3. A CONTRATANTE deverá solicitar os créditos em até 30 dias após o recebimento do relatório mensal; findo esse prazo sem manifestação, considera-se que houve renúncia aos créditos do período.\n\nCláusula 6.4. O pagamento de créditos de serviço não exclui o direito da CONTRATANTE à indenização por perdas e danos comprovados, nos limites previstos no contrato principal.\n\n## Cláusula 7 — Exceções\n\nCláusula 7.1. Não serão computados como indisponibilidade os períodos de manutenção programada comunicados conforme a Cláusula 5, os eventos de caso fortuito ou força maior e as falhas causadas por equipamentos ou ações da CONTRATANTE.\n\nCláusula 7.2. Se a manutenção programada ultrapassar o horário de término comunicado, então o tempo excedente será contado como indisponibilidade para todos os efeitos deste acordo.\n\nCláusula 7.3. Ataques de negação de serviço não são considerados força maior quando a CONTRATADA deixar de acionar os mecanismos de mitigação previstos na proposta técnica.\n\n## Cláusula 8 — Rescisão por desempenho\n\nCláusula 8.1. Se a disponibilidade mensal ficar abaixo de 97% por dois meses consecutivos ou por três meses alternados em um período de doze meses, então a CONTRATANTE poderá rescindir o contrato sem pagamento de multa rescisória.\n\nCláusula 8.2. Na hipótese de rescisão por desempenho, a CONTRATADA deverá apoiar a migração dos serviços para outro fornecedor por até 90 dias, sem custo adicional, mantendo os níveis de serviço deste acordo durante a transição.\n\nCláusula 8.3. A rescisão por desempenho deverá ser comunicada por escrito, com antecedência mínima de 30 dias, indicando os meses em que a disponibilidade ficou abaixo do limite e os relatórios que fundamentam a decisão.\n\n## Cláusula 9 — Relatórios e governança\n\nCláusula 9.1. A CONTRATADA enviará, até o quinto dia útil de cada mês, relatório com a disponibilidade apurada, a lista de chamados com os respectivos tempos de atendimento, as manutenções realizadas e os créditos devidos.\n\nCláusula 9.2. As partes realizarão reunião trimestral de acompanhamento, com a participação do gerente de infraestrutura da CONTRATANTE e do gerente de contas da CONTRATADA, para revisão dos indicadores e dos planos de melhoria.\n\nCláusula 9.3. Sempre que um incidente de severidade crítica for encerrado, a CONTRATADA entregará, em até cinco dias úteis, relatório de análise de causa raiz contendo a cronologia dos eventos, os fatores contribuintes, as ações corretivas adotadas e as medidas para evitar recorrência.\n\nCláusula 9.4. A CONTRATADA manterá à disposição da CONTRATANTE, por no mínimo 24 meses, os registros de monitoramento utilizados no cálculo da disponibilidade, para fins de auditoria interna ou externa.\n\n## Cláusula 10 — Vigência e revisão\n\nCláusula 10.1. Este acordo vigora pelo mesmo prazo do contrato principal e poderá ser revisto anualmente, por iniciativa de qualquer das partes, mediante aditivo assinado pelos representantes legais."
+  },
+  {
+   "doc_id": "TEC-05",
+   "title": "Checklist de Integração de Novos Colaboradores",
+   "genre": "checklist",
+   "text": "# Checklist de Integração de Novos Colaboradores\n\nEste checklist orienta gestores e novos colaboradores da Navalis Logística S.A. durante o primeiro mês na empresa. Marque cada item no portal de RH à medida que for concluído.\n\n## Antes do primeiro dia (gestor)\n\n- Abrir a solicitação de acessos no portal de chamados com, no mínimo, cinco dias úteis de antecedência.\n- Reservar estação de trabalho e definir um padrinho ou madrinha da própria equipe.\n- Enviar ao novo colaborador o roteiro do primeiro dia e o contato do padrinho.\n\n## Primeiro dia\n\n- Retirar o notebook corporativo e o crachá na Central de Atendimento de TI, no térreo da sede, mediante assinatura do termo de responsabilidade.\n- Cadastrar o aplicativo autenticador no celular para habilitar o segundo fator de acesso, conforme a POL-TI-07.\n- Trocar a senha provisória recebida por e-mail pessoal no primeiro login.\n- Participar da apresentação institucional, que ocorre às 9h30 no auditório.\n\n## Primeira semana\n\n- Concluir os treinamentos obrigatórios de segurança da informação, proteção de dados e código de conduta na plataforma de ensino.\n- Conhecer a política de viagens e despesas vigente, caso a função envolva deslocamentos.\n- Agendar com o gestor a primeira conversa de alinhamento de expectativas.\n- Visitar um armazém ou terminal da empresa, acompanhado pelo padrinho.\n\n## Primeiro mês\n\n- Validar com o gestor as metas do período de experiência.\n- Conferir no portal de RH os dados bancários e os dependentes cadastrados para benefícios.\n- Responder à pesquisa de integração enviada ao final do trigésimo dia.\n\nEm caso de dúvidas, procure o padrinho, o gestor imediato ou a equipe de Gente e Gestão pelo ramal 4100."
+  },
+  {
+   "doc_id": "ATD-01",
+   "title": "Central de Ajuda Lumora – Perguntas Frequentes",
+   "genre": "faq",
+   "text": "Central de Ajuda Lumora Eletrodomésticos – Perguntas Frequentes\n\nReunimos abaixo as dúvidas mais comuns recebidas pelos nossos canais de atendimento. Caso a sua pergunta não esteja aqui, fale com a nossa equipe pelo chat do site ou pelo aplicativo Lumora.\n\n**Pergunta:** Quais são os canais de atendimento da Lumora?\n**Resposta:** Atendemos pelo chat do site, pelo aplicativo Lumora e por telefone. O e-mail é reservado para o envio de documentos solicitados pela equipe durante um atendimento já aberto.\n\n**Pergunta:** Qual é o horário de atendimento?\n**Resposta:** De segunda a sexta-feira, das 8h às 20h, e aos sábados, das 9h às 14h. Não há atendimento humano aos domingos e feriados nacionais, mas o assistente virtual funciona 24 horas por dia.\n\n**Pergunta:** Como acompanho a entrega do meu pedido?\n**Resposta:** Assim que o pedido é despachado, enviamos por e-mail um código de rastreamento que pode ser consultado na área Meus Pedidos do site. A atualização do status pode levar até 24 horas após a postagem.\n\n**Pergunta:** Qual é o prazo de entrega?\n**Resposta:** O prazo é informado no carrinho antes da finalização da compra e varia conforme o CEP. Para as capitais do Sudeste, a entrega costuma ocorrer em até 4 dias úteis.\n\n**Pergunta:** Posso alterar o endereço depois de finalizar a compra?\n**Resposta:** Sim, desde que o pedido ainda não tenha sido faturado. Depois do faturamento, a alteração deixa de ser possível e o pedido precisa ser cancelado e refeito.\n\n**Pergunta:** Como cancelo um pedido?\n**Resposta:** Acesse Meus Pedidos, selecione o pedido e clique em Cancelar. Se o produto já tiver sido despachado, o cancelamento passa a ser tratado como devolução.\n\n**Pergunta:** Quais formas de pagamento são aceitas?\n**Resposta:** Aceitamos cartão de crédito em até 10 parcelas sem juros, Pix e boleto bancário. Compras pagas com Pix recebem 5% de desconto sobre o valor dos produtos.\n\n**Pergunta:** Quando o boleto é compensado?\n**Resposta:** A compensação ocorre em até 3 dias úteis após o pagamento. O pedido só é separado no estoque depois da confirmação do banco.\n\n**Pergunta:** Qual é o prazo de garantia dos produtos Lumora?\n**Resposta:** A garantia total é de 12 meses contados da data da nota fiscal, somando os 90 dias da garantia legal aos 9 meses da garantia contratual oferecida pela Lumora.\n\n**Pergunta:** Preciso guardar a nota fiscal?\n**Resposta:** Sim. A nota fiscal é indispensável para acionar a garantia, e recomendamos guardar também uma cópia digital dela no aplicativo.\n\n**Pergunta:** Como solicito assistência técnica?\n**Resposta:** Abra um chamado no aplicativo ou no chat informando o número de série do aparelho. Nossa equipe indicará o posto autorizado mais próximo ou agendará a coleta na sua casa.\n\n**Pergunta:** Em quanto tempo meu aparelho é consertado?\n**Resposta:** Depois que o produto chega ao posto autorizado, o prazo máximo para reparo é de 30 dias corridos. Se esse prazo não for cumprido, você pode escolher entre a troca, o reembolso ou o abatimento proporcional do preço.\n\n**Pergunta:** A Lumora oferece garantia estendida?\n**Resposta:** Sim. A garantia estendida pode ser contratada no momento da compra ou em até 30 dias depois dela, com cobertura adicional de 12 ou 24 meses.\n\n**Pergunta:** Como gero a etiqueta para devolver um produto?\n**Resposta:** Entre em Meus Pedidos, escolha a opção Solicitar devolução e siga as instruções na tela. A etiqueta de postagem chega ao seu e-mail em até 2 dias úteis.\n\n**Pergunta:** O produto chegou com a caixa amassada. O que faço?\n**Resposta:** Recuse o recebimento, se possível, e registre o ocorrido no comprovante da transportadora. Se já tiver recebido, fotografe a embalagem e abra um chamado em até 7 dias.\n\n**Pergunta:** Recebi um item diferente do que comprei. E agora?\n**Resposta:** Não utilize o produto e entre em contato pelo chat. Faremos a coleta do item errado e o envio do correto sem nenhum custo adicional.\n\n**Pergunta:** Vocês vendem peças de reposição?\n**Resposta:** Vendemos cestos, grelhas, filtros e mangueiras originais pela loja virtual, na seção Acessórios e Peças. Itens internos, como resistências e placas eletrônicas, são vendidos apenas para a rede autorizada.\n\n**Pergunta:** Os aparelhos funcionam em 127 V e 220 V?\n**Resposta:** A maioria dos nossos produtos é fabricada em versões separadas para cada tensão. Confira a voltagem na etiqueta do produto antes de ligá-lo na tomada.\n\n**Pergunta:** Onde encontro o manual do meu aparelho?\n**Resposta:** Todos os manuais estão disponíveis em PDF na página de cada produto e também dentro do aplicativo Lumora, na aba Meus Aparelhos.\n\n**Pergunta:** Como cadastro meu produto no aplicativo?\n**Resposta:** Toque em Adicionar aparelho e aponte a câmera para o código QR da etiqueta. O cadastro agiliza o atendimento caso você precise de suporte.\n\n**Pergunta:** Vocês recolhem eletrodomésticos antigos?\n**Resposta:** Sim, pelo programa Lumora Recicla. Na compra de um aparelho novo, você pode agendar gratuitamente a retirada de um equipamento usado da mesma categoria.\n\n**Pergunta:** Como falo com a ouvidoria?\n**Resposta:** A ouvidoria atende casos já registrados no atendimento que não tiveram solução satisfatória. Informe o protocolo anterior no formulário específico do site; a resposta é enviada em até 10 dias úteis.\n\n**Pergunta:** Posso retirar o pedido em uma loja física?\n**Resposta:** Ainda não. No momento, todas as compras feitas no site e no aplicativo são entregues no endereço informado pelo cliente.\n\n**Pergunta:** O que acontece se eu não estiver em casa na hora da entrega?\n**Resposta:** A transportadora faz até três tentativas em dias diferentes. Depois disso, o produto volta ao nosso centro de distribuição e entramos em contato para combinar um novo envio.\n\n**Pergunta:** Vocês emitem nota fiscal no CNPJ?\n**Resposta:** Nossa loja virtual atende apenas pessoas físicas. Para compras corporativas, procure um revendedor credenciado.\n\n**Pergunta:** Como recebo ofertas e cupons?\n**Resposta:** Ative as notificações do aplicativo e autorize o envio de comunicações promocionais no seu cadastro. Você pode cancelar a autorização quando quiser.\n\n**Pergunta:** Meus dados pessoais estão protegidos?\n**Resposta:** Sim. Tratamos os dados conforme a nossa Política de Privacidade, e você pode pedir a exclusão do cadastro a qualquer momento pelo aplicativo."
+  },
+  {
+   "doc_id": "ATD-02",
+   "title": "Termos de Uso e Condições de Garantia Lumora",
+   "genre": "legal",
+   "text": "Termos de Uso e Condições de Garantia – Lumora Eletrodomésticos\n\nOs presentes Termos de Uso e Condições de Garantia estabelecem as regras aplicáveis à aquisição, à utilização e à assistência técnica dos produtos comercializados pela Lumora Eletrodomésticos, bem como ao uso da loja virtual e do aplicativo Lumora, devendo ser lidos em conjunto com o manual de instruções de cada produto e com a Política de Trocas e Devoluções vigente.\n\nCAPÍTULO I – DAS DISPOSIÇÕES GERAIS\n\nArt. 1º Estes Termos aplicam-se a todas as pessoas físicas que adquirirem produtos da Lumora, diretamente pela loja virtual, pelo aplicativo ou por meio de revendedores credenciados, na qualidade de destinatárias finais, ficando a utilização dos canais digitais condicionada à aceitação integral das disposições aqui contidas.\n\nArt. 2º Para os fins destes Termos, considera-se: I – Consumidor: a pessoa física que adquire ou utiliza o produto como destinatária final, para uso pessoal ou familiar; II – Produto: o eletrodoméstico ou eletroportátil fabricado ou comercializado sob a marca Lumora; III – Rede Autorizada: o conjunto de postos de assistência técnica formalmente credenciados pela Lumora e relacionados em seu site; IV – Nota Fiscal: o documento fiscal emitido no ato da compra, que servirá de marco inicial para a contagem dos prazos de garantia.\n\nParágrafo único. As definições do caput aplicam-se indistintamente ao singular e ao plural, e eventuais termos não definidos deverão ser interpretados conforme o seu sentido usual e em favor do Consumidor.\n\nCAPÍTULO II – DA GARANTIA\n\nArt. 3º Os produtos comercializados pela Lumora contam com a garantia legal de 90 (noventa) dias, prevista na legislação de defesa do consumidor, acrescida de garantia contratual de 9 (nove) meses, totalizando 12 (doze) meses contados da data de emissão da Nota Fiscal de compra.\n\n§ 1º A garantia contratual é complementar à legal e somente começa a fluir após o término desta, de modo que o seu eventual não exercício em nada prejudica os direitos assegurados ao Consumidor por lei.\n\n§ 2º O prazo para reclamar de vícios aparentes ou de fácil constatação é de 90 (noventa) dias contados da entrega efetiva do produto, ao passo que, em se tratando de vício oculto, o prazo inicia-se no momento em que ficar evidenciado o defeito.\n\n§ 3º A garantia é vinculada ao produto e não ao comprador, sendo transferida automaticamente a terceiros em caso de doação ou revenda, desde que acompanhada da Nota Fiscal original ou de sua cópia autenticada.\n\nArt. 4º A garantia abrange a substituição de peças e a mão de obra necessárias ao reparo de defeitos de fabricação, de material ou de montagem, sem qualquer ônus para o Consumidor, desde que o atendimento seja realizado exclusivamente pela Rede Autorizada e observado o procedimento descrito no Art. 6º.\n\nParágrafo único. As peças substituídas em garantia passam a integrar o patrimônio da Lumora, que poderá retê-las para fins de análise de qualidade e rastreabilidade de lotes.\n\nArt. 5º Não estão cobertos pela garantia, ainda que dentro do prazo previsto no Art. 3º: I – danos decorrentes de quedas, impactos, contato com líquidos fora das áreas previstas, presença de insetos ou roedores no interior do aparelho ou exposição a intempéries; II – a utilização do produto em desacordo com o manual de instruções, inclusive a sua ligação em tensão elétrica diversa daquela indicada na etiqueta de identificação; III – o emprego do produto para fins comerciais, industriais ou profissionais, tais como restaurantes, lanchonetes, hotéis ou serviços de bufê, uma vez que os produtos Lumora são projetados exclusivamente para uso doméstico; IV – o desgaste natural de peças como o revestimento antiaderente, as borrachas de vedação, as escovas de motor e as lâmpadas; V – danos causados por oscilações da rede elétrica, descargas atmosféricas ou instalação elétrica inadequada do imóvel; VI – produtos cujo número de série tenha sido removido, adulterado ou tornado ilegível.\n\n§ 1º A intervenção técnica realizada por pessoa ou oficina não credenciada pela Lumora implica a extinção imediata da cobertura, independentemente do prazo remanescente, salvo se o Consumidor comprovar que a intervenção não guarda relação com o defeito reclamado.\n\n§ 2º Também não estão cobertos os custos de deslocamento do Consumidor até o posto da Rede Autorizada, ressalvadas as hipóteses de coleta domiciliar previstas no § 3º do Art. 6º.\n\nArt. 6º Para acionar a garantia, o Consumidor deverá abrir um chamado em um dos canais oficiais de atendimento, informando o número de série do produto, a descrição do defeito e o número da Nota Fiscal, após o que será indicado o posto da Rede Autorizada responsável pelo atendimento.\n\n§ 1º O prazo para reparo pela Rede Autorizada é de, no máximo, 30 (trinta) dias corridos contados do recebimento do produto pelo posto, conforme previsto na legislação aplicável.\n\n§ 2º Não sanado o vício no prazo do § 1º, o Consumidor poderá exigir, alternativamente e à sua escolha: I – a substituição do produto por outro da mesma espécie, em perfeitas condições de uso; II – a restituição imediata da quantia paga, monetariamente atualizada; III – o abatimento proporcional do preço.\n\n§ 3º A Lumora realizará a coleta domiciliar, sem custo, para produtos com peso superior a 10 (dez) quilogramas ou quando não houver posto da Rede Autorizada em um raio de 100 (cem) quilômetros do endereço do Consumidor.\n\n§ 4º O Consumidor será informado, por meio do aplicativo e por mensagem eletrônica, de cada mudança de status do reparo, inclusive do diagnóstico, da eventual necessidade de encomenda de peças e da liberação do produto para retirada.\n\nArt. 7º A Lumora poderá oferecer, de forma facultativa e mediante pagamento adicional, garantia estendida com vigência de 12 (doze) ou 24 (vinte e quatro) meses, a qual somente terá início após o término da garantia prevista no Art. 3º e será operada por seguradora parceira devidamente autorizada.\n\n§ 1º Aplicam-se à garantia estendida as mesmas exclusões do Art. 5º, acrescidas daquelas eventualmente previstas no certificado individual emitido pela seguradora.\n\n§ 2º A garantia estendida poderá ser cancelada a qualquer tempo, com restituição proporcional do valor pago correspondente ao período ainda não iniciado, deduzidos os tributos incidentes.\n\n§ 3º A contratação da garantia estendida é admitida no ato da compra ou em até 30 (trinta) dias contados da emissão da Nota Fiscal, sendo vedada a sua contratação para produtos que já apresentem defeito.\n\nArt. 8º A Lumora compromete-se a manter a oferta de peças de reposição dos seus produtos enquanto durar a sua fabricação e, após o encerramento desta, por período não inferior a 5 (cinco) anos, conforme a vida útil estimada de cada categoria.\n\nParágrafo único. Na hipótese de indisponibilidade temporária de peça necessária ao reparo de produto em garantia, a Lumora informará ao Consumidor a previsão de chegada da peça, sem que tal circunstância suspenda ou interrompa a contagem do prazo de que trata o § 1º do Art. 6º.\n\nArt. 8º-A O produto entregue em substituição a outro, nos termos do inciso I do § 2º do Art. 6º, contará com nova garantia contratual integral, contada da data de sua entrega, aplicando-se a ele todas as demais disposições deste Capítulo, inclusive as exclusões enumeradas no Art. 5º.\n\nCAPÍTULO III – DO USO DA LOJA VIRTUAL E DO APLICATIVO\n\nArt. 9º O cadastro na loja virtual e no aplicativo é pessoal e intransferível, cabendo ao Consumidor manter atualizados os seus dados e zelar pelo sigilo de sua senha, respondendo pelas operações realizadas em sua conta até a comunicação de eventual uso indevido.\n\nParágrafo único. A Lumora poderá suspender ou cancelar cadastros que apresentem indícios de fraude, uso de dados de terceiros ou aquisição de produtos em quantidade incompatível com o consumo doméstico, hipótese em que os pedidos pendentes serão cancelados e os valores eventualmente pagos, integralmente restituídos.\n\nArt. 9º-A O prazo de entrega informado no momento da compra é contado em dias úteis a partir da confirmação do pagamento, e o seu descumprimento autoriza o Consumidor a cancelar o pedido, com restituição integral dos valores pagos, inclusive do frete, ou a aguardar a entrega mediante nova data informada pela Lumora.\n\n§ 1º O recebimento do produto poderá ser feito por qualquer pessoa maior de idade presente no endereço indicado, mediante identificação, cabendo ao Consumidor indicar endereço em que haja quem possa receber a mercadoria no horário comercial.\n\n§ 2º Após três tentativas de entrega sem sucesso, o produto retornará ao centro de distribuição e o Consumidor será contatado para optar entre o reenvio, sem custo adicional, ou o cancelamento do pedido, nos termos do caput.\n\nArt. 10. Os preços, as condições de pagamento e as promoções divulgados na loja virtual são válidos exclusivamente para os canais digitais e pelo período indicado em cada oferta, podendo diferir daqueles praticados por revendedores.\n\n§ 1º Em caso de erro material evidente na divulgação do preço, assim entendido aquele manifestamente desproporcional ao valor de mercado do produto, a Lumora informará o Consumidor e oferecerá a opção de manter o pedido pelo preço correto ou cancelá-lo, com restituição integral.\n\n§ 2º O direito de arrependimento nas compras realizadas pelos canais digitais observará o disposto na Política de Trocas e Devoluções, que integra estes Termos para todos os fins.\n\nArt. 11. O tratamento dos dados pessoais do Consumidor observará a legislação de proteção de dados e a Política de Privacidade da Lumora, sendo utilizados apenas para a execução do contrato, o atendimento, o cumprimento de obrigações legais e, mediante consentimento, o envio de comunicações promocionais.\n\n§ 1º O Consumidor poderá, a qualquer tempo e sem custo, revogar o consentimento para o recebimento de comunicações promocionais, solicitar a correção de dados incompletos ou desatualizados e requerer a exclusão de seu cadastro, ressalvadas as informações cuja guarda seja exigida por lei, como aquelas relativas a documentos fiscais e ao histórico de atendimentos em garantia.\n\n§ 2º Os dados coletados pelos aparelhos conectados ao aplicativo, tais como tempo de uso, receitas selecionadas e códigos de erro exibidos, serão utilizados de forma agregada para a melhoria dos produtos e, de forma individualizada, apenas para agilizar o diagnóstico em chamados de assistência técnica abertos pelo próprio Consumidor.\n\nCAPÍTULO IV – DAS DISPOSIÇÕES FINAIS\n\nArt. 12. A Lumora poderá alterar estes Termos a qualquer tempo, mediante aviso prévio de 15 (quinze) dias publicado no site e no aplicativo, sendo certo que as alterações não afetarão as garantias de produtos adquiridos antes da sua entrada em vigor, que continuarão regidas pela versão vigente na data da compra.\n\nArt. 13. Fica eleito o foro do domicílio do Consumidor para dirimir quaisquer controvérsias decorrentes destes Termos, sem prejuízo da possibilidade de solução amigável por meio da ouvidoria ou de plataformas públicas de mediação de conflitos de consumo.\n\nParágrafo único. A tolerância da Lumora quanto ao descumprimento de qualquer disposição destes Termos não importará renúncia ao direito de exigir o seu cumprimento, nem novação das obrigações aqui estabelecidas.\n\nArt. 14. Caso qualquer disposição destes Termos venha a ser considerada nula, inválida ou ineficaz, total ou parcialmente, por decisão judicial ou administrativa, as demais disposições permanecerão em pleno vigor, devendo a cláusula atingida ser substituída por outra que, na medida do legalmente possível, preserve a finalidade originalmente pretendida e assegure ao Consumidor proteção equivalente ou superior.\n\nArt. 15. Estes Termos entram em vigor na data de sua publicação no site e no aplicativo Lumora, revogando-se a versão anterior, que permanecerá disponível para consulta na seção de documentos históricos pelo prazo mínimo de 5 (cinco) anos."
+  },
+  {
+   "doc_id": "ATD-03",
+   "title": "Ata da reunião trimestral do Comitê de Experiência do Cliente (3º trimestre)",
+   "genre": "narrative",
+   "text": "Aos catorze dias do mês de outubro, às nove horas e trinta minutos, reuniram-se na sala Ipê da sede administrativa da Lumora Eletrodomésticos os integrantes do Comitê de Experiência do Cliente para a reunião ordinária referente ao terceiro trimestre do ano. A reunião foi coordenada por Helena Vasconcelos Prado, gerente de Experiência do Cliente, e contou com a presença de Otávio Brandão Lessa, supervisor da central de atendimento, Marina Quintela Reis, coordenadora de Qualidade, Rafael Toledo Abreu, responsável pela logística reversa, e Beatriz Sallum Ferraz, do departamento jurídico, além de dois analistas de dados convidados, que apresentaram os indicadores consolidados do período. Helena abriu os trabalhos lembrando que a ata da reunião anterior havia sido aprovada por correio eletrônico e que, por isso, não seria lida novamente, passando de imediato à apresentação dos números.\n\nOs analistas informaram que, ao longo do trimestre, foram registrados 18.640 chamados em todos os canais, um aumento de 12% em relação ao trimestre anterior, explicado em parte pelo lançamento da linha de fritadeiras AirCrisp no fim de junho. O chat do site concentrou pouco mais da metade dos contatos, seguido pelo aplicativo e, em terceiro lugar, pelo telefone, que vem perdendo participação de forma consistente desde o ano passado. Apesar disso, o telefone continua sendo o canal com pior avaliação, e os analistas chamaram a atenção para o fato de que o tempo médio de espera na central telefônica subiu de 4 minutos e 10 segundos para 7 minutos e 45 segundos entre julho e setembro. Otávio explicou que a piora coincidiu com o afastamento de onze atendentes por motivo de saúde durante o surto de gripe de agosto e com a demora na reposição das vagas, que dependia de aprovação orçamentária. O Net Promoter Score do trimestre ficou em 41 pontos, seis pontos abaixo dos 47 registrados no período anterior, o que, segundo Helena, interrompe uma sequência de quatro trimestres consecutivos de alta. Ela ressaltou que a queda não deveria ser atribuída apenas ao telefone, já que as notas mais baixas vieram justamente de clientes que haviam comprado produtos novos e precisaram de suporte técnico nas primeiras semanas de uso.\n\nNa sequência, Marina apresentou a distribuição dos motivos de contato. Dúvidas sobre o andamento de entregas continuam liderando, com cerca de um terço dos chamados, mas o dado que mais preocupou o comitê foi o crescimento dos registros técnicos relacionados à AirCrisp, que passaram a representar 23% de todos os chamados do trimestre, embora o produto responda por menos de 9% das unidades vendidas no período. Ao detalhar esses registros, Marina mostrou que a maior parte não envolvia mau uso nem dúvidas de operação, como inicialmente se supunha, mas sim a exibição de um código de erro no painel logo nos primeiros dias de uso, quase sempre o mesmo. Ela relatou que a equipe de Qualidade recolheu oitenta e duas unidades devolvidas para análise em laboratório e que o padrão encontrado foi bastante homogêneo. Os sensores de temperatura dessas unidades apresentavam solda fria no conector, o que provocava leituras intermitentes e levava o aparelho a interromper o aquecimento por segurança. Todas as peças defeituosas pertenciam ao lote TC-2207, fornecido pela Termocal Componentes, empresa que passou a abastecer a fábrica em maio em substituição ao fornecedor anterior. Marina acrescentou que a inspeção de recebimento daquele lote havia sido feita por amostragem reduzida, prática adotada para fornecedores em período de homologação, e que esse procedimento já estava sendo revisto pela sua equipe.\n\nHouve um debate prolongado sobre a dimensão do problema. Rafael ponderou que nem todo aparelho do lote necessariamente apresentaria a falha e que uma convocação ampla poderia gerar custos logísticos desproporcionais em plena temporada de vendas de fim de ano, quando a capacidade das transportadoras parceiras fica comprometida. Marina respondeu que, pelo cruzamento dos números de série, o lote em questão foi instalado em aproximadamente 2.300 fritadeiras, das quais cerca de 1.950 já estavam nas mãos de consumidores, e que a taxa de falha observada nessas unidades era quase dez vezes maior do que a média histórica da linha. Beatriz acrescentou que, do ponto de vista jurídico, o risco de manter a situação sem uma comunicação ativa seria maior do que o custo da convocação, sobretudo porque o defeito, ainda que não ofereça perigo à integridade física, impede o uso regular do produto e tende a gerar reclamações sucessivas dentro do período de garantia. Após a discussão, o comitê decidiu recomendar à diretoria um chamamento voluntário, com substituição gratuita do sensor em domicílio, e não a troca do aparelho inteiro, solução considerada mais rápida e menos onerosa tanto para a empresa quanto para os clientes. Otávio pediu que a central fosse avisada com antecedência, para que os atendentes recebessem um roteiro específico antes do envio das mensagens.\n\nRafael então apresentou os números da logística reversa, que mostraram uma evolução positiva em quase todos os indicadores. O prazo médio entre a solicitação de devolução e a emissão da etiqueta de postagem caiu de quatro para dois dias úteis depois da integração automática com a transportadora, e o índice de devoluções extraviadas ficou abaixo de meio por cento pela primeira vez. O ponto negativo, segundo ele, foi o volume de reclamações sobre reembolsos, que quase dobrou em relação ao trimestre anterior. Rafael esclareceu que a Lumora solicita o estorno à operadora em até dez dias úteis após o recebimento do produto no centro de distribuição, mas que o lançamento do crédito na fatura depende do ciclo de fechamento de cada cartão. Na prática, isso faz com que parcelas da compra continuem aparecendo em uma ou duas faturas seguintes, e muitos clientes interpretam essa situação como descumprimento do prazo informado. Ficou acordado que o e-mail de confirmação da devolução passará a explicar de forma destacada como funciona o estorno em compras parceladas, e que os atendentes do chat receberão uma resposta padronizada sobre o assunto.\n\nBeatriz apresentou em seguida o relatório da ouvidoria, que recebeu 312 manifestações no trimestre, das quais 58% estavam relacionadas à demora em reparos realizados pela rede autorizada. Ela destacou que vinte e sete processos de reparo ultrapassaram o limite legal de trinta dias e que, em todos eles, os clientes optaram pela troca do produto, o que gerou um custo não previsto no orçamento. A maior parte desses atrasos concentrou-se em três postos da região Norte, que alegaram dificuldade no recebimento de peças por causa da distância do centro de distribuição. Helena sugeriu que esses postos passassem a contar com um pequeno estoque avançado das peças de maior giro, proposta que foi bem recebida, mas cuja viabilidade ainda depende de um levantamento de custos a ser feito pela área de suprimentos. Beatriz também comentou que, em dois casos, clientes relataram ter levado o aparelho a técnicos não credenciados antes de procurar a rede autorizada, e que a perda da cobertura nessas situações gerou insatisfação, embora estivesse prevista nos termos de garantia. O comitê entendeu que esse ponto precisa ser comunicado de forma mais clara no momento da venda e no próprio manual.\n\nAntes de passar ao item seguinte da pauta, os analistas apresentaram uma leitura qualitativa dos comentários abertos deixados pelos clientes na pesquisa de satisfação enviada após cada atendimento. Foram analisados pouco mais de quatro mil comentários, agrupados por tema com o auxílio de uma ferramenta de classificação de texto e depois revisados manualmente por amostragem. Os elogios mais frequentes mencionavam a cordialidade dos atendentes do chat e a rapidez na coleta de produtos para devolução, enquanto as críticas se concentravam na necessidade de repetir as mesmas informações quando o atendimento era transferido de um canal para outro. Um dos analistas observou que, em muitos casos, o cliente começava a conversa com o assistente virtual, era transferido para o chat humano e, sem solução, acabava ligando para a central, tendo de informar novamente o número do pedido, o número de série e a descrição do problema. Otávio reconheceu a falha e explicou que o histórico do assistente virtual ainda não é exibido automaticamente na tela dos atendentes de telefone, limitação que deve ser resolvida com a nova versão do sistema. Helena pediu que esse indicador, a quantidade de clientes que precisam recorrer a mais de um canal para resolver o mesmo problema, passasse a ser acompanhado mensalmente e apresentado em todas as reuniões do comitê.\n\nMarina aproveitou o tema para relatar uma iniciativa da área de Qualidade que vinha sendo testada desde agosto. Sempre que um mesmo código de erro aparece em mais de vinte chamados abertos em uma única semana para um mesmo modelo, o sistema de atendimento passa a gerar um alerta automático para a equipe de engenharia, que avalia se há indício de falha de lote. Segundo ela, se esse mecanismo já estivesse em funcionamento no início do trimestre, o problema dos sensores teria sido identificado com cerca de três semanas de antecedência, o que reduziria de forma significativa o número de unidades vendidas com a peça defeituosa. Rafael perguntou se o alerta também consideraria devoluções por arrependimento, já que alguns clientes preferem devolver o produto a abrir um chamado técnico, e Marina concordou em incluir esse dado na próxima versão do painel. Beatriz sugeriu que os critérios do alerta fossem documentados formalmente, de modo a demonstrar, se necessário, que a empresa dispõe de um processo estruturado de monitoramento de defeitos.\n\nPassou-se então ao planejamento do quarto trimestre, tradicionalmente o mais intenso do ano por causa das promoções de novembro e das vendas de fim de ano. Otávio informou que o processo seletivo para trinta e cinco atendentes temporários já foi concluído e que o treinamento começará na última semana de outubro, com foco nos produtos de maior volume de chamados. Ele também apresentou a nova versão do assistente virtual, que passará a consultar o status de pedidos e de reparos diretamente nos sistemas internos, sem necessidade de transferência para um atendente humano. Segundo as simulações feitas pela equipe de tecnologia, a nova versão deve resolver sozinha cerca de 40% dos contatos sobre entregas. Helena pediu cautela na divulgação desse número, lembrando que a versão anterior do assistente havia sido lançada com expectativas semelhantes e acabou gerando reclamações por respostas genéricas. Rafael pediu que a central fosse reforçada também aos sábados durante as semanas de pico, já que boa parte das dúvidas sobre entregas surge justamente no fim de semana, quando o atendimento humano funciona por menos horas.\n\nAo final, Helena consolidou os encaminhamentos da reunião, que serão submetidos à diretoria na semana seguinte. Ficou definido que a meta de NPS para o quarto trimestre será de 50 pontos, considerada ambiciosa diante do resultado atual, mas compatível com as ações previstas para o atendimento telefônico e para a linha AirCrisp. Quanto ao chamamento voluntário, a comunicação deverá ser enviada a todos os clientes afetados até 15 de novembro, por e-mail, mensagem no aplicativo e carta registrada, e a substituição dos sensores deverá ser concluída até o fim de janeiro. Marina ficou responsável por formalizar junto à Termocal Componentes o pedido de ressarcimento dos custos da operação, e Beatriz, por revisar o texto da comunicação antes do envio. Otávio deverá apresentar, na próxima reunião, a comparação entre o tempo de espera projetado e o efetivamente observado durante as semanas de promoção.\n\nNada mais havendo a tratar, Helena agradeceu a presença de todos e encerrou a reunião às doze horas e quinze minutos, ficando a próxima reunião ordinária marcada para a segunda quinzena de janeiro, em data a ser confirmada. A presente ata foi lavrada por um dos analistas convidados e será enviada aos participantes para aprovação por correio eletrônico, conforme a prática adotada pelo comitê."
+  },
+  {
+   "doc_id": "ATD-04",
+   "title": "Manual do Usuário – Fritadeira Elétrica Lumora AirCrisp 5L",
+   "genre": "manual",
+   "text": "# Manual do Usuário – Fritadeira Elétrica Lumora AirCrisp 5L\n\nModelo LAF-500 | Versões 127 V e 220 V\n\nObrigado por escolher a Lumora. Leia este manual com atenção antes de utilizar o aparelho e guarde-o para consultas futuras. Ele também está disponível em formato digital no aplicativo Lumora.\n\n## Especificações técnicas\n\n- Capacidade do cesto: 5 litros (aproximadamente 1,2 kg de batatas)\n- Potência: 1.500 W\n- Faixa de temperatura: ajustável de 80 °C a 200 °C, em intervalos de 5 °C\n- Temporizador: de 1 a 60 minutos, com desligamento automático\n- Peso líquido: 4,3 kg\n- Comprimento do cabo: 90 cm\n\n## Itens que acompanham o produto\n\n- Corpo da fritadeira com painel digital sensível ao toque\n- Cesto removível com revestimento antiaderente\n- Grelha interna removível\n- Guia rápido de receitas\n- Certificado de garantia\n\n## Instruções de segurança\n\nUtilize o aparelho somente em tomadas compatíveis com a tensão indicada na etiqueta. Não use extensões nem adaptadores do tipo benjamim. Nunca cubra as saídas de ar durante o funcionamento e não coloque a fritadeira embaixo de armários suspensos. As superfícies externas e o cesto ficam muito quentes; manuseie o cesto sempre pela alça. Mantenha o aparelho fora do alcance de crianças e não o utilize se o cabo ou o plugue estiverem danificados.\n\n## Antes do primeiro uso\n\n1. Retire todo o material de embalagem, incluindo adesivos e a película protetora do painel.\n2. Lave o cesto e a grelha com água morna, detergente neutro e esponja macia. Seque bem.\n3. Posicione o aparelho sobre uma superfície plana, firme e resistente ao calor, mantendo pelo menos 15 cm de espaço livre atrás e nas laterais.\n4. Ligue a fritadeira vazia a 200 °C por 10 minutos para eliminar resíduos de fabricação.\n\nNa primeira utilização, é normal que o aparelho libere um leve odor e um pouco de vapor, que desaparecem após alguns ciclos. Mantenha o ambiente ventilado durante esse período.\n\n## Como preparar os alimentos\n\n1. Conecte o plugue à tomada. O painel acende e emite um sinal sonoro curto.\n2. Pressione a tecla Liga/Desliga por dois segundos.\n3. Escolha uma das oito receitas pré-programadas ou ajuste manualmente a temperatura e o tempo com as teclas + e –.\n4. Pressione Iniciar. Para melhores resultados, deixe o aparelho pré-aquecer por 3 minutos antes de colocar os alimentos.\n5. Coloque os alimentos no cesto sem ultrapassar a marca MAX gravada na lateral interna.\n6. Na metade do tempo, retire o cesto e agite os alimentos para que dourem por igual. O aquecimento é pausado automaticamente enquanto o cesto estiver fora e retomado quando ele for recolocado.\n7. Ao final do preparo, o aparelho emite cinco sinais sonoros e o ventilador continua funcionando por 30 segundos para resfriar os componentes internos.\n\nDica: alimentos congelados industrializados não precisam de óleo. Para batatas frescas, uma colher de sopa de azeite é suficiente para 500 g.\n\n## Limpeza e manutenção\n\nDesligue o aparelho da tomada e espere esfriar completamente antes de limpar. O cesto e a grelha antiaderentes podem ser higienizados na lava-louças, no ciclo leve, mas a lavagem manual prolonga a vida útil do revestimento. Limpe o corpo do aparelho apenas com pano úmido e nunca o mergulhe em água ou em qualquer outro líquido. Não utilize palha de aço, esponjas abrasivas nem produtos à base de solventes. Se houver resíduos de gordura presos na resistência, use uma escova de cerdas macias com o aparelho frio.\n\n## Códigos de erro\n\n- E1: o cesto não está encaixado corretamente. Remova-o e recoloque-o até ouvir um clique.\n- E3: falha na leitura do sensor de temperatura. Desligue o aparelho da tomada, aguarde meia hora e ligue novamente; se o código persistir, não tente abrir o produto e procure a Rede Autorizada Lumora.\n- E5: superaquecimento por obstrução da saída de ar traseira. Desligue o aparelho, afaste-o da parede e aguarde o resfriamento.\n- E7: falha de comunicação entre o painel de controle e a placa de potência, comum após quedas ou oscilações de energia. Retire o plugue da tomada por 5 minutos antes de religar.\n- E9: tensão incompatível detectada. Desligue imediatamente e verifique se a voltagem da tomada corresponde à indicada na etiqueta.\n\nSe qualquer código voltar a aparecer depois dos procedimentos indicados, registre um chamado no aplicativo informando o número de série, que fica na etiqueta sob a base do aparelho.\n\n## Problemas comuns sem código de erro\n\n- Alimentos pouco crocantes: reduza a quantidade no cesto e agite os alimentos na metade do tempo.\n- Fumaça escura: há excesso de gordura acumulada no fundo do cesto; limpe-o antes do próximo uso.\n- Painel não acende: verifique a tomada e o disjuntor do circuito.\n\n## Tabela de tempos e temperaturas sugeridos\n\n- Batatas congeladas (500 g): 200 °C por 18 a 20 minutos, agitando na metade do tempo.\n- Coxinhas de frango (6 unidades): 180 °C por 22 minutos.\n- Filé de peixe empanado: 190 °C por 12 minutos.\n- Legumes em cubos: 180 °C por 15 minutos, com um fio de azeite.\n- Bolo de caneca: 160 °C por 10 minutos, em recipiente próprio para forno.\n\nOs tempos são apenas referências e podem variar conforme a quantidade, o tamanho dos pedaços e a temperatura inicial dos alimentos. Ao utilizar formas ou recipientes dentro do cesto, escolha modelos resistentes ao calor e que deixem espaço para a circulação do ar quente.\n\n## Descarte\n\nAo final da vida útil, não descarte o aparelho no lixo comum. Entregue-o a um ponto de coleta de eletroeletrônicos ou utilize o programa Lumora Recicla."
+  },
+  {
+   "doc_id": "ATD-05",
+   "title": "Política de Trocas e Devoluções da Loja Virtual",
+   "genre": "policy",
+   "text": "Aviso – Política de Trocas e Devoluções da Loja Virtual Lumora\n\nO cliente pode desistir da compra feita pela loja virtual ou pelo aplicativo em até 7 (sete) dias corridos a contar do recebimento do produto, sem necessidade de justificar o motivo.\n\nNesses casos, o frete de devolução é custeado integralmente pela Lumora, e o produto deve ser enviado preferencialmente na embalagem original, acompanhado de todos os acessórios, manuais e brindes recebidos.\n\nSe o produto apresentar defeito dentro do mesmo prazo de 7 dias, oferecemos a troca direta por outro idêntico, sujeita à disponibilidade em estoque. Após esse período, os defeitos devem ser tratados pela assistência técnica, de acordo com os Termos de Uso e Condições de Garantia.\n\nO reembolso de compras no cartão de crédito é solicitado à operadora em até 10 dias úteis após a chegada do produto ao nosso centro de distribuição. Para compras feitas com Pix ou boleto, o valor é devolvido na conta indicada pelo cliente em até 5 dias úteis.\n\nProdutos que retornarem com sinais de uso inadequado, avarias causadas pelo cliente ou ausência de peças passarão por análise técnica, e o cliente será informado do resultado antes de qualquer decisão.\n\nItens de higiene pessoal, como escovas de cabelo e aparadores, só podem ser devolvidos por arrependimento se estiverem com o lacre de proteção intacto, por razões sanitárias. Essa restrição não se aplica aos casos de defeito.\n\nPedidos com vários produtos podem ser devolvidos parcialmente; nesse caso, o reembolso corresponde apenas aos itens devolvidos, e o desconto promocional eventualmente aplicado ao conjunto é recalculado de forma proporcional.\n\nCompras realizadas em revendedores e lojas físicas parceiras seguem a política de trocas do próprio estabelecimento.\n\nDúvidas podem ser esclarecidas pelo chat do site ou pelo aplicativo Lumora."
+  }
+ ],
+ "queries": [
+  {
+   "qid": "CIE-Q01",
+   "query": "A suplementação semanal de vitamina D reduz quedas em idosos institucionalizados.",
+   "type": "claim",
+   "answers": [
+    {
+     "doc_id": "CIE-01",
+     "span": "A taxa de quedas foi de 1,42 por pessoa-ano no grupo colecalciferol e de 1,38 por pessoa-ano no grupo placebo (razão de taxas 1,03; IC95% 0,88–1,21; p = 0,71).",
+     "grade": 3
+    }
+   ]
+  },
+  {
+   "qid": "CIE-Q02",
+   "query": "A vitamina D diária em dose baixa diminui as quedas em mulheres idosas que vivem na comunidade.",
+   "type": "claim",
+   "answers": [
+    {
+     "doc_id": "CIE-02",
+     "span": "Ao final de 18 meses, a incidência de quedas foi 19% menor no grupo colecalciferol (RR 0,81; IC95% 0,68–0,96; p = 0,02).",
+     "grade": 3
+    }
+   ]
+  },
+  {
+   "qid": "CIE-Q03",
+   "query": "A irrigação por gotejamento aumenta a produtividade da soja no cerrado em comparação com o cultivo de sequeiro.",
+   "type": "claim",
+   "answers": [
+    {
+     "doc_id": "CIE-03",
+     "span": "Na média das três safras, a irrigação com reposição de 100% da ETc aumentou a produtividade da soja em 35,5% em relação ao sequeiro (4.620 contra 3.410 kg/ha; p < 0,001).",
+     "grade": 3
+    }
+   ]
+  },
+  {
+   "qid": "CIE-Q04",
+   "query": "O ganho de sono proporcionado por um aplicativo de higiene do sono em adolescentes se mantém seis meses após a intervenção.",
+   "type": "claim",
+   "answers": [
+    {
+     "doc_id": "CIE-04",
+     "span": "No acompanhamento de seis meses, a diferença entre os grupos havia se reduzido a 6 minutos por noite (IC95% −8 a 20 minutos; p = 0,41), sem significância estatística.",
+     "grade": 3
+    }
+   ]
+  },
+  {
+   "qid": "CIE-Q05",
+   "query": "Noites quentes estão associadas a mais internações cardiovasculares em idosos.",
+   "type": "claim",
+   "answers": [
+    {
+     "doc_id": "CIE-05",
+     "span": "Noites com temperatura mínima acima de 20 °C associaram-se a aumento de 9% nas internações cardiovasculares de idosos no dia seguinte (RR 1,09; IC95% 1,04–1,15)",
+     "grade": 3
+    }
+   ]
+  },
+  {
+   "qid": "CIE-Q06",
+   "query": "O calor extremo não aumentou de forma significativa as internações por doenças respiratórias.",
+   "type": "claim",
+   "answers": [
+    {
+     "doc_id": "CIE-05",
+     "span": "Para as doenças respiratórias, o calor extremo não se associou de forma significativa às internações (RR 1,03; IC95% 0,97–1,09)",
+     "grade": 3
+    }
+   ]
+  },
+  {
+   "qid": "CIE-Q07",
+   "query": "Qual dose de colecalciferol foi administrada por semana no ensaio QUEDA-D?",
+   "type": "factoid",
+   "answers": [
+    {
+     "doc_id": "CIE-01",
+     "span": "Os participantes do grupo intervenção receberam 50.000 UI de colecalciferol por via oral uma vez por semana, em cápsula gelatinosa, durante 52 semanas.",
+     "grade": 3
+    }
+   ]
+  },
+  {
+   "qid": "CIE-Q08",
+   "query": "Quantos dias durou o veranico registrado na safra 2022/23 do experimento com soja irrigada?",
+   "type": "factoid",
+   "answers": [
+    {
+     "doc_id": "CIE-03",
+     "span": "um veranico de 23 dias sem chuva significativa ocorreu entre os estádios R3 e R5",
+     "grade": 3
+    }
+   ]
+  },
+  {
+   "qid": "CIE-Q09",
+   "query": "Em quantas escolas foi realizado o ensaio do aplicativo SonoLeve?",
+   "type": "factoid",
+   "answers": [
+    {
+     "doc_id": "CIE-04",
+     "span": "Conduzimos um ensaio clínico randomizado por conglomerados em 14 escolas públicas estaduais de Campina do Sul, sorteadas em dois braços de sete escolas cada.",
+     "grade": 3
+    }
+   ]
+  },
+  {
+   "qid": "CIE-Q10",
+   "query": "Qual foi o risco relativo de internação por doença renal associado ao calor extremo em Porto Serrano?",
+   "type": "factoid",
+   "answers": [
+    {
+     "doc_id": "CIE-05",
+     "span": "as internações renais aumentaram 12% no período acumulado de defasagem de 0 a 3 dias (RR 1,12; IC95% 1,05–1,19)",
+     "grade": 3
+    }
+   ]
+  },
+  {
+   "qid": "CIE-Q11",
+   "query": "Os moradores de asilo que já começaram com o nível mais baixo da vitamina do sol tiveram alguma melhora?",
+   "type": "paraphrase",
+   "answers": [
+    {
+     "doc_id": "CIE-01",
+     "span": "No subgrupo com deficiência grave na linha de base (25(OH)D < 10 ng/mL; n = 143), a razão de taxas foi de 0,79 (IC95% 0,58–1,07), sem significância estatística.",
+     "grade": 3
+    }
+   ]
+  },
+  {
+   "qid": "CIE-Q12",
+   "query": "Colocar mangueirinhas enterradas na lavoura compensa? Em quanto tempo o fazendeiro recupera o dinheiro gasto?",
+   "type": "paraphrase",
+   "answers": [
+    {
+     "doc_id": "CIE-03",
+     "span": "o tempo de retorno do investimento no sistema de gotejamento foi estimado em 6,8 anos com reposição de 75% da ETc",
+     "grade": 3
+    }
+   ]
+  },
+  {
+   "qid": "CIE-Q13",
+   "query": "Os jovens abriam mesmo o programa no celular com frequência ou largaram logo?",
+   "type": "paraphrase",
+   "answers": [
+    {
+     "doc_id": "CIE-04",
+     "span": "Apenas 38% dos participantes do grupo intervenção usaram o aplicativo em quatro ou mais dias por semana ao longo das oito semanas",
+     "grade": 3
+    }
+   ]
+  },
+  {
+   "qid": "CIE-Q14",
+   "query": "Bairros com muito asfalto e pouca árvore mandam mais gente para o hospital com problema de coração quando esquenta?",
+   "type": "paraphrase",
+   "answers": [
+    {
+     "doc_id": "CIE-05",
+     "span": "Os distritos situados no quintil mais intenso da ilha de calor apresentaram risco 21% maior de internação cardiovascular nos dias de calor extremo do que os do quintil menos intenso (RR 1,21; IC95% 1,09–1,34).",
+     "grade": 3
+    }
+   ]
+  },
+  {
+   "qid": "CIE-Q15",
+   "query": "IC95% razão de taxas quedas ECR colecalciferol placebo ILPI",
+   "type": "keyword",
+   "answers": [
+    {
+     "doc_id": "CIE-01",
+     "span": "A taxa de quedas foi de 1,42 por pessoa-ano no grupo colecalciferol e de 1,38 por pessoa-ano no grupo placebo (razão de taxas 1,03; IC95% 0,88–1,21; p = 0,71).",
+     "grade": 3
+    }
+   ]
+  },
+  {
+   "qid": "CIE-Q16",
+   "query": "EUA kg/ha/mm gotejamento 75% ETc soja",
+   "type": "keyword",
+   "answers": [
+    {
+     "doc_id": "CIE-03",
+     "span": "| Gotejamento 75% ETc | 4.480 a | 111 | 5,4 |",
+     "grade": 3
+    },
+    {
+     "doc_id": "CIE-03",
+     "span": "A diferença entre as reposições de 75% e 100% da ETc não foi estatisticamente significativa, embora a primeira tenha utilizado 25% menos água.",
+     "grade": 2
+    }
+   ]
+  },
+  {
+   "qid": "CIE-Q17",
+   "query": "Quantos adolescentes participaram do ensaio SonoLeve e quanto o tempo de sono medido por actigrafia aumentou ao fim das oito semanas?",
+   "type": "multi_fact",
+   "answers": [
+    {
+     "doc_id": "CIE-04",
+     "span": "Participaram 826 estudantes de 13 a 17 anos, matriculados entre o oitavo ano do ensino fundamental e o segundo ano do ensino médio, que possuíam smartphone próprio.",
+     "grade": 3
+    },
+    {
+     "doc_id": "CIE-04",
+     "span": "Na oitava semana, o grupo SonoLeve dormia em média 21 minutos a mais por noite do que o grupo controle (IC95% 9 a 33 minutos; p = 0,001).",
+     "grade": 3
+    }
+   ]
+  },
+  {
+   "qid": "CIE-Q18",
+   "query": "Quantas internações foram analisadas no estudo de Porto Serrano e qual o aumento de internações cardiovasculares em idosos de 75 anos ou mais por grau acima do percentil 90?",
+   "type": "multi_fact",
+   "answers": [
+    {
+     "doc_id": "CIE-05",
+     "span": "Foram incluídas 412.380 internações de residentes de Porto Serrano registradas no sistema público de informações hospitalares",
+     "grade": 3
+    },
+    {
+     "doc_id": "CIE-05",
+     "span": "Entre idosos com 75 anos ou mais, cada 1 °C acima do percentil 90 associou-se a aumento de 4,8% nas internações cardiovasculares (RR 1,048; IC95% 1,026–1,071).",
+     "grade": 3
+    }
+   ]
+  },
+  {
+   "qid": "TEC-Q01",
+   "query": "RPO SIS-ERP-04",
+   "type": "keyword",
+   "answers": [
+    {
+     "doc_id": "TEC-01",
+     "span": "| SIS-ERP-04 | ERP financeiro e fiscal | 15 minutos | 4 horas |",
+     "grade": 3
+    }
+   ]
+  },
+  {
+   "qid": "TEC-Q02",
+   "query": "POL-TI-07 MFA VPN",
+   "type": "keyword",
+   "answers": [
+    {
+     "doc_id": "TEC-01",
+     "span": "Conforme a POL-TI-07, toda conexão por VPN exige autenticação multifator (MFA) com aplicativo autenticador homologado, sendo vedado o uso de SMS como segundo fator.",
+     "grade": 3
+    }
+   ]
+  },
+  {
+   "qid": "TEC-Q03",
+   "query": "P1 tempo de resposta meta de resolução",
+   "type": "keyword",
+   "answers": [
+    {
+     "doc_id": "TEC-01",
+     "span": "| P1 | Parada total de sistema crítico ou impacto em mais de um site | 15 minutos | 4 horas |",
+     "grade": 3
+    }
+   ]
+  },
+  {
+   "qid": "TEC-Q04",
+   "query": "Cláusula 7.1 força maior indisponibilidade",
+   "type": "keyword",
+   "answers": [
+    {
+     "doc_id": "TEC-04",
+     "span": "Cláusula 7.1. Não serão computados como indisponibilidade os períodos de manutenção programada comunicados conforme a Cláusula 5, os eventos de caso fortuito ou força maior e as falhas causadas por equipamentos ou ações da CONTRATANTE.",
+     "grade": 3
+    }
+   ]
+  },
+  {
+   "qid": "TEC-Q05",
+   "query": "SIS-WMS-02 RTO",
+   "type": "keyword",
+   "answers": [
+    {
+     "doc_id": "TEC-01",
+     "span": "| SIS-WMS-02 | Gestão de armazéns (WMS) | 5 minutos | 2 horas |",
+     "grade": 3
+    }
+   ]
+  },
+  {
+   "qid": "TEC-Q06",
+   "query": "Qual é o valor da diária de alimentação em capitais na política de viagens de 2025?",
+   "type": "factoid",
+   "answers": [
+    {
+     "doc_id": "TEC-03",
+     "span": "| Capitais e Distrito Federal | R$ 450,00 | R$ 150,00 |",
+     "grade": 3
+    }
+   ]
+  },
+  {
+   "qid": "TEC-Q07",
+   "query": "Em quantos dias úteis após o retorno devo fazer a prestação de contas da viagem pela política de 2025?",
+   "type": "factoid",
+   "answers": [
+    {
+     "doc_id": "TEC-03",
+     "span": "A prestação de contas deve ser registrada no SIS-DSP-06 em até 5 dias úteis após o retorno da viagem",
+     "grade": 3
+    }
+   ]
+  },
+  {
+   "qid": "TEC-Q08",
+   "query": "Qual a disponibilidade mensal mínima garantida pela Teralume no contrato CT-2024-118?",
+   "type": "factoid",
+   "answers": [
+    {
+     "doc_id": "TEC-04",
+     "span": "Cláusula 3.1. A CONTRATADA garante disponibilidade mensal mínima de 99,8% (noventa e nove inteiros e oito décimos por cento) para cada um dos serviços abrangidos por este acordo.",
+     "grade": 3
+    }
+   ]
+  },
+  {
+   "qid": "TEC-Q09",
+   "query": "Por quantos dias ficam guardados os backups incrementais diários?",
+   "type": "factoid",
+   "answers": [
+    {
+     "doc_id": "TEC-01",
+     "span": "Os backups incrementais diários são executados entre 23h e 4h e mantidos por 35 dias no repositório em disco do datacenter de Itajaí.",
+     "grade": 3
+    }
+   ]
+  },
+  {
+   "qid": "TEC-Q10",
+   "query": "qual o máximo que a empresa banca por uma noite de hotel numa cidade do interior?",
+   "type": "paraphrase",
+   "answers": [
+    {
+     "doc_id": "TEC-03",
+     "span": "| Demais cidades do território nacional | R$ 320,00 | R$ 110,00 |",
+     "grade": 3
+    }
+   ]
+  },
+  {
+   "qid": "TEC-Q11",
+   "query": "vou visitar um cliente com meu carro particular; quanto a empresa me devolve pela distância que eu rodar?",
+   "type": "paraphrase",
+   "answers": [
+    {
+     "doc_id": "TEC-03",
+     "span": "O uso de veículo próprio é reembolsado à razão de R$ 1,10 por quilômetro rodado, calculado pela rota mais curta entre a origem e o destino, já incluídos combustível, desgaste e seguro.",
+     "grade": 3
+    }
+   ]
+  },
+  {
+   "qid": "TEC-Q12",
+   "query": "onde eu pego o laptop da firma e a identificação no meu dia de estreia?",
+   "type": "paraphrase",
+   "answers": [
+    {
+     "doc_id": "TEC-05",
+     "span": "Retirar o notebook corporativo e o crachá na Central de Atendimento de TI, no térreo da sede, mediante assinatura do termo de responsabilidade.",
+     "grade": 3
+    }
+   ]
+  },
+  {
+   "qid": "TEC-Q13",
+   "query": "O que a Navalis pode fazer se a disponibilidade do datacenter ficar abaixo de 97% por dois meses seguidos?",
+   "type": "conditional",
+   "answers": [
+    {
+     "doc_id": "TEC-04",
+     "span": "Cláusula 8.1. Se a disponibilidade mensal ficar abaixo de 97% por dois meses consecutivos ou por três meses alternados em um período de doze meses, então a CONTRATANTE poderá rescindir o contrato sem pagamento de multa rescisória.",
+     "grade": 3
+    }
+   ]
+  },
+  {
+   "qid": "TEC-Q14",
+   "query": "O que acontece se eu atrasar a prestação de contas da viagem pela política de 2025?",
+   "type": "conditional",
+   "answers": [
+    {
+     "doc_id": "TEC-03",
+     "span": "Se a prestação de contas não for entregue no prazo, então novos adiantamentos ficam bloqueados e, após 30 dias corridos de atraso, o valor adiantado é descontado em folha de pagamento.",
+     "grade": 3
+    }
+   ]
+  },
+  {
+   "qid": "TEC-Q15",
+   "query": "O que acontece se um incidente P1 não for resolvido dentro do RTO do sistema?",
+   "type": "conditional",
+   "answers": [
+    {
+     "doc_id": "TEC-01",
+     "span": "Se um incidente P1 não for resolvido dentro do RTO do sistema afetado, então o gerente de plantão convoca o Comitê de Crise e o diretor de TI assume a coordenação da resposta.",
+     "grade": 3
+    }
+   ]
+  },
+  {
+   "qid": "TEC-Q16",
+   "query": "No SLA da Teralume, qual o prazo de primeira resposta para chamados críticos e qual o limite máximo dos créditos de serviço?",
+   "type": "multi_fact",
+   "answers": [
+    {
+     "doc_id": "TEC-04",
+     "span": "| Crítica | Indisponibilidade total de serviço ou de link dedicado | 15 minutos | 4 horas |",
+     "grade": 3
+    },
+    {
+     "doc_id": "TEC-04",
+     "span": "Cláusula 6.2. Os créditos de serviço são limitados a 30% (trinta por cento) do valor mensal total do contrato e serão aplicados na fatura do mês subsequente ao da apuração.",
+     "grade": 3
+    }
+   ]
+  },
+  {
+   "qid": "TEC-Q17",
+   "query": "Para onde são enviadas as cópias de backup fora de Itajaí e quem aprova as mudanças emergenciais?",
+   "type": "multi_fact",
+   "answers": [
+    {
+     "doc_id": "TEC-01",
+     "span": "Uma cópia de cada backup semanal é replicada para o site secundário de Campinas, e os backups mensais são enviados ao cofre imutável em nuvem, com bloqueio contra exclusão durante todo o período de retenção.",
+     "grade": 3
+    },
+    {
+     "doc_id": "TEC-01",
+     "span": "Mudanças emergenciais são aprovadas pelo gerente de plantão em conjunto com o coordenador do sistema afetado e devem ser ratificadas pelo Comitê de Mudanças na reunião seguinte.",
+     "grade": 3
+    }
+   ]
+  },
+  {
+   "qid": "TEC-Q18",
+   "query": "Na política de viagens de 2025, com quantos dias de antecedência a passagem deve ser comprada e qual o percentual máximo de adiantamento?",
+   "type": "multi_fact",
+   "answers": [
+    {
+     "doc_id": "TEC-03",
+     "span": "As passagens devem ser compradas exclusivamente pela agência de viagens credenciada, com antecedência mínima de 10 dias corridos da data de embarque.",
+     "grade": 3
+    },
+    {
+     "doc_id": "TEC-03",
+     "span": "O colaborador pode solicitar adiantamento de até 60% do valor estimado da viagem, com pedido registrado pelo menos 5 dias úteis antes do embarque.",
+     "grade": 3
+    }
+   ]
+  },
+  {
+   "qid": "ATD-Q01",
+   "type": "paraphrase",
+   "query": "mudei de ideia sobre um negócio que pedi pelo site, ainda dá tempo de mandar de volta sem explicar nada?",
+   "answers": [
+    {
+     "doc_id": "ATD-05",
+     "span": "O cliente pode desistir da compra feita pela loja virtual ou pelo aplicativo em até 7 (sete) dias corridos a contar do recebimento do produto, sem necessidade de justificar o motivo.",
+     "grade": 3
+    }
+   ]
+  },
+  {
+   "qid": "ATD-Q02",
+   "type": "paraphrase",
+   "query": "liguei a máquina nova e saiu um cheirinho estranho com uma fumacinha, tem problema?",
+   "answers": [
+    {
+     "doc_id": "ATD-04",
+     "span": "Na primeira utilização, é normal que o aparelho libere um leve odor e um pouco de vapor, que desaparecem após alguns ciclos.",
+     "grade": 3
+    }
+   ]
+  },
+  {
+   "qid": "ATD-Q03",
+   "type": "paraphrase",
+   "query": "se eu levar num técnico do meu bairro pra dar uma olhada, depois ainda consigo o conserto de graça com vocês?",
+   "answers": [
+    {
+     "doc_id": "ATD-02",
+     "span": "A intervenção técnica realizada por pessoa ou oficina não credenciada pela Lumora implica a extinção imediata da cobertura, independentemente do prazo remanescente",
+     "grade": 3
+    }
+   ]
+  },
+  {
+   "qid": "ATD-Q04",
+   "type": "paraphrase",
+   "query": "quanto tempo a galera tem ficado pendurada no telefone até alguém atender?",
+   "answers": [
+    {
+     "doc_id": "ATD-03",
+     "span": "o tempo médio de espera na central telefônica subiu de 4 minutos e 10 segundos para 7 minutos e 45 segundos entre julho e setembro",
+     "grade": 3
+    }
+   ]
+  },
+  {
+   "qid": "ATD-Q05",
+   "type": "paraphrase",
+   "query": "posso colocar a parte que sai junto com os pratos sujos na máquina?",
+   "answers": [
+    {
+     "doc_id": "ATD-04",
+     "span": "O cesto e a grelha antiaderentes podem ser higienizados na lava-louças, no ciclo leve, mas a lavagem manual prolonga a vida útil do revestimento.",
+     "grade": 3
+    }
+   ]
+  },
+  {
+   "qid": "ATD-Q06",
+   "type": "paraphrase",
+   "query": "como eu descubro onde anda a encomenda que comprei?",
+   "answers": [
+    {
+     "doc_id": "ATD-01",
+     "span": "Assim que o pedido é despachado, enviamos por e-mail um código de rastreamento que pode ser consultado na área Meus Pedidos do site.",
+     "grade": 3
+    }
+   ]
+  },
+  {
+   "qid": "ATD-Q07",
+   "type": "factoid",
+   "query": "Qual é a duração da garantia contratual oferecida pela Lumora além da garantia legal?",
+   "answers": [
+    {
+     "doc_id": "ATD-02",
+     "span": "acrescida de garantia contratual de 9 (nove) meses, totalizando 12 (doze) meses contados da data de emissão da Nota Fiscal de compra",
+     "grade": 3
+    }
+   ]
+  },
+  {
+   "qid": "ATD-Q08",
+   "type": "factoid",
+   "query": "Qual é a temperatura máxima que a AirCrisp 5L alcança?",
+   "answers": [
+    {
+     "doc_id": "ATD-04",
+     "span": "Faixa de temperatura: ajustável de 80 °C a 200 °C, em intervalos de 5 °C",
+     "grade": 3
+    }
+   ]
+  },
+  {
+   "qid": "ATD-Q09",
+   "type": "factoid",
+   "query": "Quem coordenou a reunião do Comitê de Experiência do Cliente do terceiro trimestre?",
+   "answers": [
+    {
+     "doc_id": "ATD-03",
+     "span": "A reunião foi coordenada por Helena Vasconcelos Prado, gerente de Experiência do Cliente",
+     "grade": 3
+    }
+   ]
+  },
+  {
+   "qid": "ATD-Q10",
+   "type": "factoid",
+   "query": "Até que horas o atendimento humano funciona aos sábados?",
+   "answers": [
+    {
+     "doc_id": "ATD-01",
+     "span": "De segunda a sexta-feira, das 8h às 20h, e aos sábados, das 9h às 14h.",
+     "grade": 3
+    }
+   ]
+  },
+  {
+   "qid": "ATD-Q11",
+   "type": "keyword",
+   "query": "erro E7 AirCrisp",
+   "answers": [
+    {
+     "doc_id": "ATD-04",
+     "span": "E7: falha de comunicação entre o painel de controle e a placa de potência, comum após quedas ou oscilações de energia.",
+     "grade": 3
+    }
+   ]
+  },
+  {
+   "qid": "ATD-Q12",
+   "type": "keyword",
+   "query": "Art. 13 foro eleito",
+   "answers": [
+    {
+     "doc_id": "ATD-02",
+     "span": "Art. 13. Fica eleito o foro do domicílio do Consumidor para dirimir quaisquer controvérsias decorrentes destes Termos",
+     "grade": 3
+    }
+   ]
+  },
+  {
+   "qid": "ATD-Q13",
+   "type": "multi_hop",
+   "query": "Uso a fritadeira Lumora na minha lanchonete e ela quebrou com seis meses; a garantia de um ano cobre o conserto?",
+   "answers": [
+    {
+     "doc_id": "ATD-01",
+     "span": "A garantia total é de 12 meses contados da data da nota fiscal, somando os 90 dias da garantia legal aos 9 meses da garantia contratual",
+     "grade": 2
+    },
+    {
+     "doc_id": "ATD-02",
+     "span": "o emprego do produto para fins comerciais, industriais ou profissionais, tais como restaurantes, lanchonetes, hotéis ou serviços de bufê",
+     "grade": 3
+    }
+   ]
+  },
+  {
+   "qid": "ATD-Q14",
+   "type": "multi_hop",
+   "query": "A AirCrisp mostra E3 mesmo depois de desligar e religar; o que significa e em quanto tempo a assistência tem que consertar?",
+   "answers": [
+    {
+     "doc_id": "ATD-04",
+     "span": "E3: falha na leitura do sensor de temperatura. Desligue o aparelho da tomada, aguarde meia hora e ligue novamente; se o código persistir, não tente abrir o produto e procure a Rede Autorizada Lumora.",
+     "grade": 3
+    },
+    {
+     "doc_id": "ATD-01",
+     "span": "Depois que o produto chega ao posto autorizado, o prazo máximo para reparo é de 30 dias corridos.",
+     "grade": 3
+    }
+   ]
+  },
+  {
+   "qid": "ATD-Q15",
+   "type": "multi_hop",
+   "query": "Se eu devolver um produto por arrependimento, quem paga o frete e como consigo a etiqueta de envio?",
+   "answers": [
+    {
+     "doc_id": "ATD-05",
+     "span": "Nesses casos, o frete de devolução é custeado integralmente pela Lumora",
+     "grade": 3
+    },
+    {
+     "doc_id": "ATD-01",
+     "span": "Entre em Meus Pedidos, escolha a opção Solicitar devolução e siga as instruções na tela. A etiqueta de postagem chega ao seu e-mail em até 2 dias úteis.",
+     "grade": 3
+    }
+   ]
+  },
+  {
+   "qid": "ATD-Q16",
+   "type": "multi_fact",
+   "query": "Qual foi o NPS do terceiro trimestre e qual meta de NPS foi definida para o quarto trimestre?",
+   "answers": [
+    {
+     "doc_id": "ATD-03",
+     "span": "O Net Promoter Score do trimestre ficou em 41 pontos, seis pontos abaixo dos 47 registrados no período anterior",
+     "grade": 3
+    },
+    {
+     "doc_id": "ATD-03",
+     "span": "Ficou definido que a meta de NPS para o quarto trimestre será de 50 pontos",
+     "grade": 3
+    }
+   ]
+  },
+  {
+   "qid": "ATD-Q17",
+   "type": "multi_fact",
+   "query": "Qual fornecedor entregou o lote de sensores defeituosos da AirCrisp e até quando os clientes afetados devem ser avisados do chamamento?",
+   "answers": [
+    {
+     "doc_id": "ATD-03",
+     "span": "Todas as peças defeituosas pertenciam ao lote TC-2207, fornecido pela Termocal Componentes",
+     "grade": 3
+    },
+    {
+     "doc_id": "ATD-03",
+     "span": "a comunicação deverá ser enviada a todos os clientes afetados até 15 de novembro",
+     "grade": 3
+    }
+   ]
+  },
+  {
+   "qid": "ATD-Q18",
+   "type": "multi_fact",
+   "query": "Nos termos de garantia, qual o prazo para reclamar de um defeito aparente e qual o prazo máximo de reparo na rede autorizada?",
+   "answers": [
+    {
+     "doc_id": "ATD-02",
+     "span": "O prazo para reclamar de vícios aparentes ou de fácil constatação é de 90 (noventa) dias contados da entrega efetiva do produto",
+     "grade": 3
+    },
+    {
+     "doc_id": "ATD-02",
+     "span": "O prazo para reparo pela Rede Autorizada é de, no máximo, 30 (trinta) dias corridos contados do recebimento do produto pelo posto",
+     "grade": 3
+    }
+   ]
+  }
+ ]
+}

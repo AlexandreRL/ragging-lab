@@ -111,6 +111,8 @@ Full walkthrough, platform notes and troubleshooting: **[docs/SETUP.md](docs/SET
 | Path | What it is |
 |---|---|
 | **[`retrieval_eval_and_vector_search_internals.ipynb`](retrieval_eval_and_vector_search_internals.ipynb)** | **The lab.** 64 cells, 10 sections, runs offline in ~90 s. Start here. |
+| **[`embedding_chunking_retrieval_advisor.ipynb`](embedding_chunking_retrieval_advisor.ipynb)** | **The advisor (POC).** Describe your project in one cell; get a measured recommendation for embedding model, chunk size, retrieval method, similarity and index, plus a JSON contract. ~5–6 min cold, ~2 min cached |
+| [`data/embedfit_corpus_ptbr.json`](data/embedfit_corpus_ptbr.json) | The advisor's bundled demo: 15 fictitious Brazilian-Portuguese documents (3 genres), 54 hand-labelled queries with verbatim answer spans |
 | [`alexandre_ai_engineer_rag_with_evaluation.ipynb`](alexandre_ai_engineer_rag_with_evaluation.ipynb) | The original interview task, unmodified — the scaffold the lab answers |
 | [`docs/SETUP.md`](docs/SETUP.md) | Install, kernels, platform gotchas, troubleshooting table |
 | [`docs/NOTEBOOK_TOUR.md`](docs/NOTEBOOK_TOUR.md) | Section-by-section guide: what each one proves, and the cell to steal |
@@ -132,6 +134,24 @@ Full walkthrough, platform notes and troubleshooting: **[docs/SETUP.md](docs/SET
 | 8 | **Reranking** | Cross-encoder, Claude listwise, MMR; NDCG lift priced per millisecond; candidate-depth knee |
 | 9 | End-to-end `RAGSystem` | Citations, calibrated abstention, rules + LLM-judge groundedness, honest metrics |
 | 10 | Your lab | A config sweep harness, a leaderboard, 10 exercises, and a walk-through cheat sheet |
+
+### The advisor: from "how do I measure it" to "what should I pick"
+
+[`embedding_chunking_retrieval_advisor.ipynb`](embedding_chunking_retrieval_advisor.ipynb) turns the lab's measurements into a decision
+tool, in two stages:
+
+1. **Recommend (instant).** A rules engine reads your profile (language, query style, latency/RAM/context budgets, scale) and
+   your corpus statistics. It prunes what cannot work, for example an English-only model on Portuguese, or chunks a model would
+   silently truncate, and ranks the rest with printed points.
+2. **Verify (measured).** A staged sweep runs the shortlist on labelled queries: chunking first, then models, then rerankers.
+   It picks **the cheapest configuration that is not significantly worse than the best** (paired bootstrap).
+
+Chunk sizes are compared fairly with **answer@budget**: is the answer span inside the first N retrieved tokens, where N is your
+LLM's real context budget? It writes `outputs/embedfit_recommendation.json` and appends to a run log.
+
+Extra one-time downloads (~2.5 GB): `paraphrase-multilingual-MiniLM-L12-v2`, `multilingual-e5-small`, `multilingual-e5-base`
+and the `mmarco-mMiniLMv2` multilingual reranker; `bge-m3` (~2.3 GB) only at `effort="thorough"`. With an `ANTHROPIC_API_KEY`,
+Claude also writes a *silver* query set, and the notebook checks whether it would have picked the same configuration as the gold labels.
 
 ---
 
